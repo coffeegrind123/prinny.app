@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T13:04:44.094Z",
+ "generated_at": "2026-11-29T13:27:51.304Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1089,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 38
+   "cache_age_days": 39
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-11-14T11:31:31.588Z",
-   "cache_age_days": 14
+   "cache_age_days": 15
   }
  ],
  "servers": [
@@ -3342,7 +3342,7 @@
    "name": "federated.nexus",
    "client_domain": "matrix.federated.nexus",
    "software": "continuwuity",
-   "version": "26.11.0-alpha.2 (037a829)",
+   "version": "26.11.0-rc.1 (b1779f7)",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -11790,7 +11790,7 @@
    "name": "proxymana.net",
    "client_domain": "matrix.proxymana.net",
    "software": "Synapse",
-   "version": "1.165.0",
+   "version": "1.166.0",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -13797,7 +13797,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.0-alpha.2 (18c1ce4)",
+   "version": "26.11.0-rc.1 (dc7daef)",
    "registration": {
     "open": false,
     "vanilla": false,
