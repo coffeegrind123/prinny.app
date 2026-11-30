@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T13:27:51.304Z",
+ "generated_at": "2026-11-30T15:33:28.521Z",
  "refresh_interval_hours": 24,
  "counts": {
-  "total": 1089,
+  "total": 1087,
   "open_registration": 1064,
   "merged_from_multiple_sources": 16
  },
@@ -16,24 +16,21 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 39
+   "cache_age_days": 40
   },
   {
    "id": "joinmatrix",
    "url": "https://servers.joinmatrix.org/servers.json",
    "ok": true,
    "stale": false,
-   "count": 47
+   "count": 45
   },
   {
    "id": "privacydev",
    "url": "https://www.privacydev.net/matrix_instances.csv",
-   "ok": false,
-   "stale": true,
-   "count": 35,
-   "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
-   "cached_at": "2026-11-14T11:31:31.588Z",
-   "cache_age_days": 15
+   "ok": true,
+   "stale": false,
+   "count": 35
   }
  ],
  "servers": [
@@ -2374,40 +2371,6 @@
    ]
   },
   {
-   "name": "data.coop",
-   "client_domain": "matrix.data.coop",
-   "software": "Synapse",
-   "version": "1.152.0",
-   "registration": {
-    "open": false,
-    "vanilla": false,
-    "captcha": false,
-    "email_required": true
-   },
-   "info": {
-    "description": "A general homeserver operated by a Danish tech collective.",
-    "homepage": "https://data.coop/",
-    "rules": "https://git.data.coop/data.coop/dokumenter/src/branch/main/Acceptable%20Usage%20Policy.md",
-    "isp": "tyktech (Denmark)",
-    "jurisdiction": "Denmark",
-    "languages": [
-     "Dansk"
-    ],
-    "features": [
-     "Tech collective"
-    ],
-    "longstanding": false
-   },
-   "ipv6": false,
-   "sliding_sync": true,
-   "online_status": 2,
-   "ver_status": 0,
-   "room_directory": -1,
-   "sources": [
-    "joinmatrix"
-   ]
-  },
-  {
    "name": "dautreme.fr",
    "client_domain": "dautreme.fr",
    "software": "Synapse",
@@ -2604,39 +2567,6 @@
    },
    "sources": [
     "asra"
-   ]
-  },
-  {
-   "name": "deuxfleurs.fr",
-   "client_domain": "im.deuxfleurs.fr",
-   "software": "Synapse",
-   "version": "1.144.0",
-   "registration": {
-    "open": false,
-    "vanilla": false,
-    "captcha": false,
-    "email_required": true
-   },
-   "info": {
-    "description": "A general homeserver operated by a French tech collective.",
-    "homepage": "https://deuxfleurs.fr/",
-    "isp": "ProXad (France)",
-    "jurisdiction": "France",
-    "languages": [
-     "Français"
-    ],
-    "features": [
-     "Tech collective"
-    ],
-    "longstanding": false
-   },
-   "ipv6": true,
-   "sliding_sync": true,
-   "online_status": 2,
-   "ver_status": 0,
-   "room_directory": -1,
-   "sources": [
-    "joinmatrix"
    ]
   },
   {
@@ -3272,7 +3202,7 @@
    "name": "fachschaften.org",
    "client_domain": "matrix.fachschaften.org",
    "software": "Synapse",
-   "version": "1.165.0",
+   "version": "1.166.0",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -4747,37 +4677,6 @@
    },
    "sources": [
     "asra"
-   ]
-  },
-  {
-   "name": "hyteck.de",
-   "client_domain": "synapse.hyteck.de",
-   "software": "Synapse",
-   "version": "1.143.0rc2",
-   "registration": {
-    "open": false,
-    "vanilla": false,
-    "captcha": false,
-    "email_required": true
-   },
-   "info": {
-    "description": "A personal homeserver.",
-    "homepage": "https://hyteck.de/services/",
-    "rules": "https://hyteck.de/services/",
-    "isp": "Jonas Pasche (Germany)",
-    "jurisdiction": "Germany",
-    "languages": [
-     "Deutsch"
-    ],
-    "longstanding": false
-   },
-   "ipv6": true,
-   "sliding_sync": true,
-   "online_status": 2,
-   "ver_status": 0,
-   "room_directory": 8,
-   "sources": [
-    "joinmatrix"
    ]
   },
   {
@@ -10556,6 +10455,41 @@
    ]
   },
   {
+   "name": "mureno.eu",
+   "client_domain": "matrix.mureno.eu",
+   "software": "Synapse",
+   "version": "1.163.0",
+   "registration": {
+    "open": true,
+    "vanilla": false,
+    "method": "In-house Element",
+    "link": "https://app.mureno.eu/",
+    "captcha": false,
+    "captcha_note": "See homepage for token.",
+    "email_required": false
+   },
+   "info": {
+    "description": "A general homeserver.",
+    "homepage": "https://mureno.eu/",
+    "rules": "https://mureno.eu/fr/rules.fr.html",
+    "privacy_policy": "https://mureno.eu/fr/privacy.fr.html",
+    "isp": "OVH (France)",
+    "jurisdiction": "France?",
+    "languages": [
+     "Français"
+    ],
+    "longstanding": false
+   },
+   "ipv6": false,
+   "sliding_sync": true,
+   "online_status": 2,
+   "ver_status": 2,
+   "room_directory": -1,
+   "sources": [
+    "joinmatrix"
+   ]
+  },
+  {
    "name": "mx.675576.xyz",
    "client_domain": "mx.675576.xyz",
    "software": "Synapse",
@@ -12939,7 +12873,7 @@
    "name": "sk.community",
    "client_domain": "matrix.sk.community",
    "software": "Synapse",
-   "version": "1.164.2",
+   "version": "1.166.0",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -13489,7 +13423,7 @@
    "version": "1.150.0",
    "registration": {
     "open": true,
-    "vanilla": true,
+    "vanilla": false,
     "method": "In-house Element",
     "link": "https://web.synod.im/",
     "captcha": false,
@@ -13516,7 +13450,7 @@
    },
    "ipv6": true,
    "sliding_sync": true,
-   "online_status": 1,
+   "online_status": 2,
    "ver_status": 2,
    "room_directory": -1,
    "sources": [
@@ -13567,10 +13501,8 @@
    "software": "Synapse",
    "version": "1.166.0",
    "registration": {
-    "open": true,
+    "open": false,
     "vanilla": false,
-    "method": "In-house Element",
-    "link": "https://chat.tchncs.de/#/register",
     "captcha": true,
     "recaptcha": true,
     "hcaptcha": false,
@@ -13601,7 +13533,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1580,
+   "room_directory": 1577,
    "sources": [
     "joinmatrix",
     "privacydev"
@@ -13797,7 +13729,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.0-rc.1 (dc7daef)",
+   "version": "26.11.0-rc.1 (8144c94)",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -13929,37 +13861,6 @@
    },
    "sources": [
     "asra"
-   ]
-  },
-  {
-   "name": "transgirl.cafe",
-   "client_domain": "transgirl.cafe",
-   "software": "Synapse",
-   "version": "1.131.0",
-   "registration": {
-    "open": false,
-    "vanilla": false,
-    "captcha": false,
-    "email_required": false
-   },
-   "info": {
-    "description": "A homeserver belonging to safe space for members of the trans, nonbinary and queer community.",
-    "homepage": "https://transgirl.cafe/",
-    "rules": "https://transgirl.cafe/@cafe/pages/ToS",
-    "isp": "? (Germany)",
-    "jurisdiction": "Germany",
-    "languages": [
-     "English"
-    ],
-    "longstanding": false
-   },
-   "ipv6": false,
-   "sliding_sync": false,
-   "online_status": 0,
-   "ver_status": 0,
-   "room_directory": -1,
-   "sources": [
-    "joinmatrix"
    ]
   },
   {
@@ -14580,6 +14481,39 @@
    },
    "sources": [
     "asra"
+   ]
+  },
+  {
+   "name": "xenia.gay",
+   "client_domain": "matrix.xenia.gay",
+   "software": "Tuwunel",
+   "version": "1.9.4",
+   "registration": {
+    "open": false,
+    "vanilla": false,
+    "method": "Application Form",
+    "link": "https://cloud.xenia.gay/index.php/apps/forms/s/EaCEfDGaQat3TYfDdwALSE7E",
+    "captcha": false,
+    "email_required": true
+   },
+   "info": {
+    "description": "xenia.gay hosts some FOSS alternatives to big tech services, intended to be used by queers, furries, therians, anarchists, communists and antifascists.",
+    "homepage": "https://xenia.gay/",
+    "rules": "https://xenia.gay/",
+    "isp": "netcup (Germany)",
+    "jurisdiction": "Unknown",
+    "languages": [
+     "English"
+    ],
+    "longstanding": false
+   },
+   "ipv6": false,
+   "sliding_sync": true,
+   "online_status": 2,
+   "ver_status": 2,
+   "room_directory": -1,
+   "sources": [
+    "joinmatrix"
    ]
   },
   {
