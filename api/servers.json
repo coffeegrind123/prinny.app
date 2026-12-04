@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-03T03:53:35.959Z",
+ "generated_at": "2026-12-04T05:16:43.234Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 42
+   "cache_age_days": 43
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-11-30T15:32:47.932Z",
-   "cache_age_days": 2
+   "cache_age_days": 3
   }
  ],
  "servers": [
@@ -728,6 +728,33 @@
    "sources": [
     "asra"
    ]
+  },
+  {
+   "name": "badstuebner.biz",
+   "client_domain": "matrix.badstuebner.biz",
+   "registration": {
+    "open": true,
+    "captcha": true,
+    "recaptcha": true,
+    "hcaptcha": false,
+    "email_required": false
+   },
+   "privacy": {
+    "tor_friendly": true,
+    "cloudflare": false,
+    "similarweb_rank": 19774767
+   },
+   "sources": [
+    "privacydev"
+   ],
+   "aliases": [
+    "matrix.badstuebner.biz"
+   ],
+   "link_evidence": {
+    "linked_to": "badstuebner.biz",
+    "method": "well-known",
+    "detail": "https://badstuebner.biz/.well-known/matrix/client → matrix.badstuebner.biz"
+   }
   },
   {
    "name": "bark.lgbt",
@@ -2728,7 +2755,7 @@
   },
   {
    "name": "doginahat.net.nz",
-   "client_domain": "doginahat.net.nz",
+   "client_domain": "matrix.doginahat.net.nz",
    "software": "continuwuity",
    "version": "26.11.0 (1362014)",
    "registration": {
@@ -2750,7 +2777,7 @@
    },
    "ipv6": false,
    "sliding_sync": true,
-   "online_status": 0,
+   "online_status": 2,
    "ver_status": 2,
    "room_directory": 3,
    "sources": [
@@ -6308,25 +6335,6 @@
    },
    "sources": [
     "asra"
-   ]
-  },
-  {
-   "name": "matrix.badstuebner.biz",
-   "client_domain": "matrix.badstuebner.biz",
-   "registration": {
-    "open": true,
-    "captcha": true,
-    "recaptcha": true,
-    "hcaptcha": false,
-    "email_required": false
-   },
-   "privacy": {
-    "tor_friendly": true,
-    "cloudflare": false,
-    "similarweb_rank": 19774767
-   },
-   "sources": [
-    "privacydev"
    ]
   },
   {
@@ -10453,7 +10461,7 @@
    "name": "mureno.eu",
    "client_domain": "matrix.mureno.eu",
    "software": "Synapse",
-   "version": "1.163.0",
+   "version": "1.166.0",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -10478,7 +10486,7 @@
    "ipv6": false,
    "sliding_sync": true,
    "online_status": 2,
-   "ver_status": 1,
+   "ver_status": 2,
    "room_directory": -1,
    "sources": [
     "joinmatrix"
@@ -11624,7 +11632,7 @@
    "name": "private.coffee",
    "client_domain": "matrix.private.coffee",
    "software": "Synapse",
-   "version": "1.164.2",
+   "version": "1.166.0",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -13528,7 +13536,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1578,
+   "room_directory": 1579,
    "sources": [
     "joinmatrix",
     "privacydev"
@@ -13724,7 +13732,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.0 (032e5ce)",
+   "version": "26.11.0 (d5cf029)",
    "registration": {
     "open": false,
     "vanilla": false,
