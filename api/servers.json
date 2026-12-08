@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T15:30:03.984Z",
+ "generated_at": "2026-12-08T15:33:47.871Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 47
+   "cache_age_days": 48
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-11-30T15:32:47.932Z",
-   "cache_age_days": 6
+   "cache_age_days": 8
   }
  ],
  "servers": [
@@ -3795,7 +3795,7 @@
    "sliding_sync": true,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 20,
+   "room_directory": 19,
    "sources": [
     "asra",
     "joinmatrix"
@@ -3873,7 +3873,7 @@
    "sliding_sync": true,
    "online_status": 2,
    "ver_status": 1,
-   "room_directory": 84,
+   "room_directory": 82,
    "sources": [
     "asra",
     "joinmatrix"
@@ -13536,7 +13536,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1579,
+   "room_directory": 1576,
    "sources": [
     "joinmatrix",
     "privacydev"
@@ -13638,7 +13638,7 @@
    "sliding_sync": true,
    "online_status": 2,
    "ver_status": 1,
-   "room_directory": 116,
+   "room_directory": 112,
    "sources": [
     "joinmatrix"
    ]
@@ -13732,7 +13732,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.0 (88c5e0b)",
+   "version": "26.11.0 (80e1ec2)",
    "registration": {
     "open": false,
     "vanilla": false,
