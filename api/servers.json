@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T15:33:47.871Z",
+ "generated_at": "2026-12-09T17:58:11.671Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 48
+   "cache_age_days": 49
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-11-30T15:32:47.932Z",
-   "cache_age_days": 8
+   "cache_age_days": 9
   }
  ],
  "servers": [
@@ -3275,7 +3275,7 @@
    "name": "federated.nexus",
    "client_domain": "matrix.federated.nexus",
    "software": "continuwuity",
-   "version": "26.11.0 (e204fdc)",
+   "version": "26.11.0 (665e518)",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -10723,7 +10723,7 @@
    "name": "nhjkl.com",
    "client_domain": "nhjkl.com",
    "software": "Synapse",
-   "version": "1.167.0rc1",
+   "version": "1.167.0",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -11356,7 +11356,7 @@
    "name": "pikaviestin.fi",
    "client_domain": "matrix.pikaviestin.fi",
    "software": "Synapse",
-   "version": "1.163.2",
+   "version": "1.167.0rc1",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -11382,7 +11382,7 @@
    "ipv6": true,
    "sliding_sync": true,
    "online_status": 2,
-   "ver_status": 1,
+   "ver_status": 2,
    "room_directory": -1,
    "sources": [
     "joinmatrix"
@@ -12130,7 +12130,7 @@
    "name": "rollenspiel.chat",
    "client_domain": "rollenspiel.chat",
    "software": "Synapse",
-   "version": "1.165.0",
+   "version": "1.166.0",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -12876,7 +12876,7 @@
    "name": "sk.community",
    "client_domain": "matrix.sk.community",
    "software": "Synapse",
-   "version": "1.166.0",
+   "version": "1.167.0",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -12900,7 +12900,7 @@
    "ipv6": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 23,
+   "room_directory": 24,
    "sources": [
     "joinmatrix"
    ]
@@ -13536,7 +13536,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1576,
+   "room_directory": 1578,
    "sources": [
     "joinmatrix",
     "privacydev"
@@ -13732,7 +13732,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.0 (80e1ec2)",
+   "version": "26.11.0 (8d1e841)",
    "registration": {
     "open": false,
     "vanilla": false,
