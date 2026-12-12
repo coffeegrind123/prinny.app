@@ -1,0 +1,1 @@
+async function e(){throw Error(`This build uses the client of its host, which does the crypto`)}async function t(){throw Error(`This build uses the client of its host, which does the crypto`)}export{e as initRustCrypto,t as preloadRustCrypto};
