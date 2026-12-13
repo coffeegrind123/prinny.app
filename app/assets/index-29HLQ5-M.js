@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/katex-Bbm9xy-N.css","assets/ReactPrism-BsBWq7W-.js","assets/ReactPrism-CLcyLdmD.css","assets/maplibre-gl-8qRUISz9.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/katex-Bbm9xy-N.css","assets/ReactPrism-BdDTb5XE.js","assets/ReactPrism-CLcyLdmD.css","assets/maplibre-gl-8qRUISz9.css"])))=>i.map(i=>d[i]);
 let xve, jF, KS, fk, N, aVe, fC, rz, iC, $Ae, oC, bF, R, WD, c, JO, cn, J, L, wD, Dve, u, LN, fr, NF, V, PF, ml, aL, LS, yF, z, CD, PM, Hn, mVe, _C, sVe, lC, DO, g, O2e, yn, CO, s, SD, Sve, Cve, uHe, ww, b$, vve, fHe, U, Mqe, _D, aHe, sT, ED, rHe, Zw, tHe, jw, lHe, Uw, S$, xD, FF, kg, EI, Ume, THe, yD, sHe, qw, qNt, TD, C$, hve, cHe, Xw, kD, E$, bve, Ent, vD, KNt, DD, iHe, iD, dHe, QC, oVe, lhe, nHe, mC, oHe, EC, Ej, F;
 let __tla = (async ()=>{
     let e, t, n, r, i, a, o, l, d;
@@ -25375,7 +25375,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e === `/` ? `*` :
         }
         return e;
     }
-    var fne = `auth_AuthLayout`, pne = `auth_AuthCard`, mne = `auth_AuthLogo folds-reset_DefaultReset folds-reset_TextReset`, hne = `auth_AuthHeader`, gne = `auth_AuthCardContent`, _ne = `auth_AuthFooter`, dh = `4.11.292`;
+    var fne = `auth_AuthLayout`, pne = `auth_AuthCard`, mne = `auth_AuthLogo folds-reset_DefaultReset folds-reset_TextReset`, hne = `auth_AuthHeader`, gne = `auth_AuthCardContent`, _ne = `auth_AuthFooter`, dh = `4.11.293`;
     function vne() {
         return (0, M.jsxs)(N, {
             className: _ne,
@@ -57655,7 +57655,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             let n = this.getDeviceId();
             if (n === null) throw Error(`Cannot enable encryption on MatrixClient with unknown deviceId: ensure deviceId is passed in createClient().`);
             this.logger.debug(`Downloading Rust crypto library`);
-            let r = await (await nh(()=>import(`./rust-crypto-CNP6WifQ.js`).then(async (m)=>{
+            let r = await (await nh(()=>import(`./rust-crypto-XX7v7Q4V.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 }), [])).initRustCrypto({
@@ -68694,7 +68694,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         u4e = e;
     }
     async function f4e() {
-        await (await nh(()=>import(`./rust-crypto-CNP6WifQ.js`).then(async (m)=>{
+        await (await nh(()=>import(`./rust-crypto-XX7v7Q4V.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), [])).preloadRustCrypto();
@@ -80972,7 +80972,7 @@ https://www.w3ctech.com/topic/2226`));
         if (P7e) return tP;
         P7e = !0;
         try {
-            rP() && (tP = await nh(()=>import(`./dist-js-yc5DUar-.js`).then(async (m)=>{
+            rP() && (tP = await nh(()=>import(`./dist-js-HCeS4ffg.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 }), []));
@@ -83141,7 +83141,7 @@ https://www.w3ctech.com/topic/2226`));
         if (!rP()) return null;
         if (LF !== null) return LF;
         try {
-            return LF = (await nh(()=>import(`./dist-js-sDR7FzQ8.js`).then(async (m)=>{
+            return LF = (await nh(()=>import(`./dist-js-FH9eeqqV.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 }), [])).platform(), LF;
@@ -84422,7 +84422,7 @@ https://www.w3ctech.com/topic/2226`));
                 r(`checking`), s(null);
                 try {
                     let { check: e } = await nh(async ()=>{
-                        let { check: e } = await import(`./dist-js-CVqfIJ9r.js`).then(async (m)=>{
+                        let { check: e } = await import(`./dist-js-WYEy_-YB.js`).then(async (m)=>{
                             await m.__tla;
                             return m;
                         });
@@ -84445,7 +84445,7 @@ https://www.w3ctech.com/topic/2226`));
                 try {
                     await c.downloadAndInstall(), r(`installing`);
                     let { relaunch: e } = await nh(async ()=>{
-                        let { relaunch: e } = await import(`./dist-js-CG9h4Lks.js`).then(async (m)=>{
+                        let { relaunch: e } = await import(`./dist-js-C6t2HcVy.js`).then(async (m)=>{
                             await m.__tla;
                             return m;
                         });
@@ -106904,7 +106904,7 @@ https://www.w3ctech.com/topic/2226`));
         typeof e == `string` && e.length > 0 && rje.add(e);
     };
     MA();
-    var ije = (0, j.lazy)(()=>nh(()=>import(`./ReactPrism-BsBWq7W-.js`).then(async (m)=>{
+    var ije = (0, j.lazy)(()=>nh(()=>import(`./ReactPrism-BdDTb5XE.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([1,2])));
@@ -119283,7 +119283,7 @@ https://www.w3ctech.com/topic/2226`));
             t,
             n
         ]);
-    }, OUe = (0, j.lazy)(()=>nh(()=>import(`./MashupPicker-DkV6_79E.js`).then(async (m)=>{
+    }, OUe = (0, j.lazy)(()=>nh(()=>import(`./MashupPicker-BfwD1zdO.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), []));
@@ -130514,7 +130514,7 @@ https://www.w3ctech.com/topic/2226`));
             let { value: n } = this.target;
             return this.target.value = `${n.substring(0, e.start)}${t}${n.substring(e.end)}`, new mG(e.start, e.start + t.length, e.direction);
         }
-    }, wXe = `TextViewer_TextViewer folds-reset_DefaultReset folds-reset_TextReset`, TXe = `TextViewer_TextViewerHeader folds-reset_DefaultReset folds-reset_TextReset`, EXe = `TextViewer_TextViewerContent folds-reset_DefaultReset folds-reset_TextReset`, DXe = `TextViewer_TextViewerPre folds-reset_DefaultReset folds-reset_TextReset`, OXe = `TextViewer_TextViewerPrePadding`, kXe = (0, j.lazy)(()=>nh(()=>import(`./ReactPrism-BsBWq7W-.js`).then(async (m)=>{
+    }, wXe = `TextViewer_TextViewer folds-reset_DefaultReset folds-reset_TextReset`, TXe = `TextViewer_TextViewerHeader folds-reset_DefaultReset folds-reset_TextReset`, EXe = `TextViewer_TextViewerContent folds-reset_DefaultReset folds-reset_TextReset`, DXe = `TextViewer_TextViewerPre folds-reset_DefaultReset folds-reset_TextReset`, OXe = `TextViewer_TextViewerPrePadding`, kXe = (0, j.lazy)(()=>nh(()=>import(`./ReactPrism-BdDTb5XE.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([1,2]))), AXe = (0, j.forwardRef)(({ text: e, langName: t, size: n, className: r, ...i }, a)=>(0, M.jsx)(R, {
@@ -131679,7 +131679,7 @@ https://www.w3ctech.com/topic/2226`));
         n ? s = `Android app` : rP() && (s = `desktop app`);
         let c = uZe({
             version: dh,
-            commit: `a2ed947`,
+            commit: `c00dcdc`,
             platform: s,
             userAgent: navigator.userAgent,
             homeserver: e.baseUrl,
@@ -131876,7 +131876,7 @@ https://www.w3ctech.com/topic/2226`));
                                                                             children: [
                                                                                 `v`,
                                                                                 dh,
-                                                                                ` (a2ed947)`
+                                                                                ` (c00dcdc)`
                                                                             ]
                                                                         })
                                                                     ]
@@ -142836,7 +142836,7 @@ https://www.w3ctech.com/topic/2226`));
                             await m.__tla;
                             return m;
                         }), []),
-                    nh(()=>import(`./tauri-hls-loader-BfBmVAnL.js`).then(async (m)=>{
+                    nh(()=>import(`./tauri-hls-loader-k6M7Jmpi.js`).then(async (m)=>{
                             await m.__tla;
                             return m;
                         }), [])
@@ -145478,7 +145478,7 @@ https://www.w3ctech.com/topic/2226`));
         });
     }
     var zut = `PdfViewer_PdfViewer folds-reset_DefaultReset folds-reset_TextReset`, But = `PdfViewer_PdfViewerHeader folds-reset_DefaultReset folds-reset_TextReset`, Vut = ()=>hc(`/app/`), Hut = ()=>ah((0, j.useCallback)(async ()=>{
-            let e = await nh(()=>import(`./pdf-so6aUW-O.js`).then(async (m)=>{
+            let e = await nh(()=>import(`./pdf-8VvPFTA1.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 }), []);
@@ -192587,7 +192587,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         (0, j.useEffect)(()=>{
             rP() && !n.current && (n.current = !0, (async ()=>{
                 let { TrayIcon: e } = await nh(async ()=>{
-                    let { TrayIcon: e } = await import(`./tray-COBbcXQj.js`).then(async (m)=>{
+                    let { TrayIcon: e } = await import(`./tray-Deq06bJk.js`).then(async (m)=>{
                         await m.__tla;
                         return m;
                     });
@@ -192595,7 +192595,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         TrayIcon: e
                     };
                 }, []), { Menu: n } = await nh(async ()=>{
-                    let { Menu: e } = await import(`./menu-DJCC8gdl.js`).then(async (m)=>{
+                    let { Menu: e } = await import(`./menu-BLC1qY58.js`).then(async (m)=>{
                         await m.__tla;
                         return m;
                     });
@@ -192603,7 +192603,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         Menu: e
                     };
                 }, []), { defaultWindowIcon: r } = await nh(async ()=>{
-                    let { defaultWindowIcon: e } = await import(`./app-B7AWX0Hq.js`).then(async (m)=>{
+                    let { defaultWindowIcon: e } = await import(`./app-X5btgxNs.js`).then(async (m)=>{
                         await m.__tla;
                         return m;
                     });
@@ -192629,7 +192629,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             text: `Quit`,
                             action: async ()=>{
                                 let { exit: e } = await nh(async ()=>{
-                                    let { exit: e } = await import(`./dist-js-CG9h4Lks.js`).then(async (m)=>{
+                                    let { exit: e } = await import(`./dist-js-C6t2HcVy.js`).then(async (m)=>{
                                         await m.__tla;
                                         return m;
                                     });
@@ -193947,7 +193947,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             if (!rP()) return;
             let t, n = !1;
             return nh(async ()=>{
-                let { onOpenUrl: e, getCurrent: t } = await import(`./dist-js-Bd_qbOht.js`).then(async (m)=>{
+                let { onOpenUrl: e, getCurrent: t } = await import(`./dist-js-BP5ClBeT.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 });
@@ -194012,7 +194012,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             if (!rP()) return;
             let e, t = !1;
             return nh(async ()=>{
-                let { onOpenUrl: e, getCurrent: t } = await import(`./dist-js-Bd_qbOht.js`).then(async (m)=>{
+                let { onOpenUrl: e, getCurrent: t } = await import(`./dist-js-BP5ClBeT.js`).then(async (m)=>{
                     await m.__tla;
                     return m;
                 });
