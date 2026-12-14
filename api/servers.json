@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T19:09:51.997Z",
+ "generated_at": "2026-12-14T20:58:47.153Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 53
+   "cache_age_days": 54
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-11-30T15:32:47.932Z",
-   "cache_age_days": 13
+   "cache_age_days": 14
   }
  ],
  "servers": [
@@ -758,7 +758,7 @@
   },
   {
    "name": "bark.lgbt",
-   "client_domain": "bark.lgbt",
+   "client_domain": "synapse.bark.lgbt",
    "software": "Synapse",
    "version": "1.166.0",
    "registration": {
@@ -783,7 +783,7 @@
    },
    "ipv6": true,
    "sliding_sync": true,
-   "online_status": 0,
+   "online_status": 2,
    "ver_status": 2,
    "room_directory": 43,
    "sources": [
@@ -2606,7 +2606,7 @@
    },
    "ipv6": false,
    "sliding_sync": true,
-   "online_status": 2,
+   "online_status": 0,
    "ver_status": 2,
    "room_directory": -1,
    "sources": [
@@ -3205,7 +3205,7 @@
    "name": "fachschaften.org",
    "client_domain": "matrix.fachschaften.org",
    "software": "Synapse",
-   "version": "1.166.0",
+   "version": "1.167.0",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -3275,7 +3275,7 @@
    "name": "federated.nexus",
    "client_domain": "matrix.federated.nexus",
    "software": "continuwuity",
-   "version": "26.11.0 (9a8f5ff)",
+   "version": "26.11.0 (8c85a0b)",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -13536,7 +13536,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1580,
+   "room_directory": 1579,
    "sources": [
     "joinmatrix",
     "privacydev"
@@ -13732,7 +13732,7 @@
    "name": "thursdaycouncil.org",
    "client_domain": "continuwuity.thursdaycouncil.org",
    "software": "continuwuity",
-   "version": "26.11.1 (c0b349e)",
+   "version": "26.11.1 (6851573)",
    "registration": {
     "open": false,
     "vanilla": false,
