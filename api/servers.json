@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T15:26:37.903Z",
+ "generated_at": "2026-12-17T11:00:22.010Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 56
+   "cache_age_days": 57
   },
   {
    "id": "joinmatrix",
@@ -28,9 +28,12 @@
   {
    "id": "privacydev",
    "url": "https://www.privacydev.net/matrix_instances.csv",
-   "ok": true,
-   "stale": false,
-   "count": 35
+   "ok": false,
+   "stale": true,
+   "count": 35,
+   "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
+   "cached_at": "2026-12-16T15:25:57.639Z",
+   "cache_age_days": 0
   }
  ],
  "servers": [
@@ -9212,25 +9215,6 @@
    ]
   },
   {
-   "name": "matrix.sibnsk.net",
-   "client_domain": "matrix.sibnsk.net",
-   "registration": {
-    "open": true,
-    "captcha": true,
-    "recaptcha": true,
-    "hcaptcha": false,
-    "email_required": false
-   },
-   "privacy": {
-    "tor_friendly": true,
-    "cloudflare": false,
-    "similarweb_rank": 8911689
-   },
-   "sources": [
-    "privacydev"
-   ]
-  },
-  {
    "name": "matrix.sigmatech.de",
    "client_domain": "matrix.sigmatech.de",
    "software": "Synapse",
@@ -10434,7 +10418,7 @@
     "longstanding": false
    },
    "ipv6": true,
-   "online_status": 2,
+   "online_status": 0,
    "ver_status": 2,
    "room_directory": -1,
    "sources": [
@@ -12780,6 +12764,33 @@
    ]
   },
   {
+   "name": "sibnsk.net",
+   "client_domain": "matrix.sibnsk.net",
+   "registration": {
+    "open": true,
+    "captcha": true,
+    "recaptcha": true,
+    "hcaptcha": false,
+    "email_required": false
+   },
+   "privacy": {
+    "tor_friendly": true,
+    "cloudflare": false,
+    "similarweb_rank": 8911689
+   },
+   "sources": [
+    "privacydev"
+   ],
+   "aliases": [
+    "matrix.sibnsk.net"
+   ],
+   "link_evidence": {
+    "linked_to": "sibnsk.net",
+    "method": "well-known",
+    "detail": "https://sibnsk.net/.well-known/matrix/client → matrix.sibnsk.net"
+   }
+  },
+  {
    "name": "sigterm.uk",
    "client_domain": "sigterm.uk",
    "last_check": "2026-10-21T00:09:55.000Z",
@@ -13517,7 +13528,7 @@
    "sliding_sync": false,
    "online_status": 2,
    "ver_status": 2,
-   "room_directory": 1581,
+   "room_directory": 1583,
    "sources": [
     "joinmatrix",
     "privacydev"
