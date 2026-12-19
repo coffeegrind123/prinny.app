@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T10:36:57.579Z",
+ "generated_at": "2026-12-19T10:06:14.755Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -16,7 +16,7 @@
    "count": 1037,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-10-21T09:23:33.398Z",
-   "cache_age_days": 58
+   "cache_age_days": 59
   },
   {
    "id": "joinmatrix",
@@ -33,7 +33,7 @@
    "count": 35,
    "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
    "cached_at": "2026-12-16T15:25:57.639Z",
-   "cache_age_days": 1
+   "cache_age_days": 2
   }
  ],
  "servers": [
