@@ -1,6 +1,6 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/matrix-sdk-crypto-wasm-jM5xRE4m.js","assets/index-B3iONJG2.js","assets/index-EbT3v1eg.css"])))=>i.map(i=>d[i]);
-import { B as e, Bt as t, Ct as n, Mt as r, R as i, Rt as a, Vt as o, _t as s, gt as c, ht as l, mt as u, vt as d, wt as f, z as p, zt as m, __tla as __tla_0 } from "./index-B3iONJG2.js";
-import { M as h, d as g, j as _ } from "./matrix-sdk-crypto-wasm-jM5xRE4m.js";
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/matrix-sdk-crypto-wasm-D-Laeqlw.js","assets/index-BihSGR14.js","assets/index-EbT3v1eg.css"])))=>i.map(i=>d[i]);
+import { B as e, Bt as t, Ct as n, Mt as r, R as i, Rt as a, Vt as o, _t as s, gt as c, ht as l, mt as u, vt as d, wt as f, z as p, zt as m, __tla as __tla_0 } from "./index-BihSGR14.js";
+import { M as h, d as g, j as _ } from "./matrix-sdk-crypto-wasm-D-Laeqlw.js";
 let x, S, b, v, C, w, T, E;
 let __tla = Promise.all([
     (()=>{
@@ -387,7 +387,7 @@ let __tla = Promise.all([
         return D(C.RECIPROCATE_LOGIN_ON_EXISTING_DEVICE, e, t, n);
     };
     E = async function(e, t, n) {
-        return await (await o(()=>import(`./matrix-sdk-crypto-wasm-jM5xRE4m.js`).then(async (m)=>{
+        return await (await o(()=>import(`./matrix-sdk-crypto-wasm-D-Laeqlw.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }).then((e)=>e.n), __vite__mapDeps([0,1,2]))).initAsync(), D(C.LOGIN_ON_NEW_DEVICE, e, t, n);
