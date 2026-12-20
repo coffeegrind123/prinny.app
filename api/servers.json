@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T10:11:58.003Z",
+ "generated_at": "2026-12-20T21:19:16.010Z",
  "refresh_interval_hours": 24,
  "counts": {
   "total": 1087,
@@ -14,7 +14,7 @@
    "ok": false,
    "stale": true,
    "count": 1037,
-   "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
+   "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: HTTP 502",
    "cached_at": "2026-10-21T09:23:33.398Z",
    "cache_age_days": 60
   },
@@ -28,12 +28,9 @@
   {
    "id": "privacydev",
    "url": "https://www.privacydev.net/matrix_instances.csv",
-   "ok": false,
-   "stale": true,
-   "count": 35,
-   "error": "Error: both routes failed — direct: TypeError: fetch failed <- ConnectTimeoutError UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.privacydev.net:443, timeout: 10000ms); proxy: Error: curl exit 7: curl: (7) CONNECT tunnel failed, response 403",
-   "cached_at": "2026-12-16T15:25:57.639Z",
-   "cache_age_days": 3
+   "ok": true,
+   "stale": false,
+   "count": 35
   }
  ],
  "servers": [
