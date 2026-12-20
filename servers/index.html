@@ -785,9 +785,15 @@
           // same-day cache is the system working, not a problem to report.
           (data.sources || []).forEach(function (s) {
             if (s.stale && (s.cache_age_days || 0) > 3) {
+              // A source whose servers were each re-checked (asra while its
+              // list is offline) is current, not out of date: say what happened.
               notice(
-                s.id + ' has been unreachable for ' + s.cache_age_days +
-                  ' days, so its contribution may be out of date.'
+                s.verification
+                  ? s.id + "'s list has been offline for " + s.cache_age_days +
+                      ' days. Its servers are re-checked every day, and only those still' +
+                      ' open to sign-ups are listed.'
+                  : s.id + ' has been unreachable for ' + s.cache_age_days +
+                      ' days, so its contribution may be out of date.'
               );
             }
           });
@@ -816,10 +822,18 @@
             card.appendChild(link);
             card.appendChild(text('div', 'n', (src.count || 0).toLocaleString()));
             card.appendChild(text('div', 's', BLURB[src.id] || ''));
-            var state = text('div', 's ' + (src.stale ? 'stale' : 'ok'),
-              src.stale
-                ? 'cached' + (src.cache_age_days ? ' \u00b7 ' + src.cache_age_days + 'd old' : ' \u00b7 today')
-                : 'fetched live');
+            var checked = src.verification && src.verification.checked_at;
+            var checkedDays = checked
+              ? Math.floor((Date.now() - new Date(checked).getTime()) / 86400000)
+              : NaN;
+            var stateText;
+            if (!src.stale) stateText = 'fetched live';
+            else if (checked)
+              stateText = 'list offline \u00b7 re-checked ' +
+                (checkedDays <= 0 ? 'today' : checkedDays === 1 ? 'yesterday' : checkedDays + 'd ago');
+            else
+              stateText = 'cached' + (src.cache_age_days ? ' \u00b7 ' + src.cache_age_days + 'd old' : ' \u00b7 today');
+            var state = text('div', 's ' + (src.stale && !checked ? 'stale' : 'ok'), stateText);
             card.appendChild(state);
             el.sources.appendChild(card);
           });
