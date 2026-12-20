@@ -33,6 +33,9 @@ const MAX_AGE_HOURS = 48;
 // Only enforced under --freshness-gate (see below); as a publish gate it would
 // do the opposite of its job, freezing the whole API over one dead upstream.
 const MAX_STALE_DAYS = 3;
+// A stale source whose servers were each re-checked (asra while its upstream
+// is down) is accurate rather than frozen, as long as the check is recent.
+const MAX_VERIFICATION_AGE_DAYS = 2;
 
 // Two modes, one script:
 //   (default)          publish gate — runs BEFORE the commit, must not fail on
@@ -92,11 +95,23 @@ for (const id of ['asra', 'joinmatrix', 'privacydev']) {
     const msg =
       `source ${id} is STALE (${Number.isFinite(age) ? `${age}d` : 'no cache'}, ` +
       `${s.error ?? 'no error given'}), serving cache`;
-    if (FRESHNESS_GATE && Number.isFinite(age) && age >= MAX_STALE_DAYS) {
+    const v = s.verification;
+    const verifiedDays = v?.checked_at
+      ? (Date.now() - new Date(v.checked_at).getTime()) / 86_400_000
+      : Infinity;
+    if (verifiedDays <= MAX_VERIFICATION_AGE_DAYS) {
+      warn(
+        `${msg}; ${v.checked} cached servers re-checked ${v.checked_at}: ${v.open} open, ` +
+          `${v.closed} closed, ${v.gone} gone, ${v.unknown} unreachable, ${v.published} published`,
+      );
+    } else if (FRESHNESS_GATE && Number.isFinite(age) && age >= MAX_STALE_DAYS) {
       fail(`${msg} — past the ${MAX_STALE_DAYS}d freshness limit`);
     } else {
       warn(msg);
     }
+  }
+  if (s.verification && s.verification.checked >= 100 && s.verification.open === 0) {
+    fail(`source ${id}: the re-check found no open server among ${s.verification.checked} — the check is broken, not the servers`);
   }
   if (s.count === 0) warn(`source ${id} contributed 0 entries`);
 }
@@ -146,7 +161,18 @@ try {
 
 if (previous?.counts?.total) {
   const before = previous.counts.total;
-  const shrink = (before - total) / before;
+  // Servers the asra re-check removed (closed, gone, or unconfirmed past the
+  // grace period) are an explained shrink, measured server by server. Only
+  // what is left over counts against the limit. Measured against the previous
+  // file's asra count, so a source that suddenly parses half its rows still
+  // trips it.
+  const prevAsra = previous.sources?.find((x) => x.id === 'asra')?.count ?? 0;
+  const nowAsra = byId.asra?.count ?? 0;
+  const explained = byId.asra?.verification ? Math.max(0, prevAsra - nowAsra) : 0;
+  if (explained) {
+    console.log(`[validate] ${explained} asra servers dropped by the registration re-check`);
+  }
+  const shrink = (before - explained - total) / before;
   if (shrink > MAX_SHRINK_RATIO) {
     fail(
       `server count fell ${(shrink * 100).toFixed(1)}% (${before} → ${total}), ` +

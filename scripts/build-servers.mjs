@@ -52,6 +52,24 @@
  * egress to actually get the file, and an alarm so a source that stops
  * refreshing cannot age quietly again.
  *
+ * WHEN asra.gr WENT AWAY (re-verification)
+ * ----------------------------------------
+ * wiki.asra.gr has answered every request with 502 since autumn 2026 (last
+ * good Wayback capture 2026-09-16, every one since 2026-11-10 a 502; the whole
+ * site, not just the page, and through the proxy too). Its only equivalent,
+ * the-federation.info, has returned 502 since at least 2026-12-01. Serving the
+ * frozen cache forever would publish servers that have closed or vanished.
+ *
+ * So while asra is down, every cached asra server is checked here, daily
+ * (verifyAsra): find its client API, then ask whether it takes sign-ups —
+ * the OIDC auth metadata first (`prompt_values_supported` contains `create`),
+ * because a server on the Matrix Authentication Service answers the legacy
+ * register endpoint with "Registration has been disabled" even when it is
+ * open (matrix.org and tchncs.de do), then `POST /register {}`, whose 401
+ * lists the sign-up flows. Only servers confirmed open, or confirmed within
+ * the last VERIFY_GRACE_DAYS, are published. None is ever removed from the
+ * set being checked, because nothing else could ever add it back.
+ *
  * A NOTE ON THE asra.gr POSTGRES DSN
  * ----------------------------------
  * The wiki page embeds a `<sql db="pgsql://...">` tag whose credentials are
@@ -139,6 +157,18 @@ const PROXY_CONNECT_TIMEOUT_S = 30;
 // two missed crons plus slack — well short of the 21 days privacydev spent
 // silently stale before anyone noticed.
 const STALE_ALARM_DAYS = 3;
+
+// asra re-verification (see "WHEN asra.gr WENT AWAY" above).
+const VERIFY_FILE = path.join(CACHE_DIR, 'asra-checks.json');
+const VERIFY_TIMEOUT_MS = 8_000;
+// ~1000 servers, up to five small requests each; 24 at a time finishes in
+// about four minutes, measured.
+const VERIFY_CONCURRENCY = 24;
+// A server that cannot be reached is published for this long after it was
+// last confirmed open, so a server down for an afternoon does not vanish.
+const VERIFY_GRACE_DAYS = 14;
+const VERIFY_USER_AGENT =
+  'prinny.app-server-list/1.0 (+https://github.com/coffeegrind123/prinny.app; daily registration check)';
 
 // ---------------------------------------------------------------------------
 // small helpers
@@ -690,6 +720,218 @@ async function loadSource(id, parse, { accept } = {}) {
 }
 
 // ---------------------------------------------------------------------------
+// asra re-verification
+// ---------------------------------------------------------------------------
+
+/**
+ * One request, answered with its status and parsed JSON body (null when the
+ * body is not JSON). Throws only for transport failures and timeouts.
+ */
+async function requestJson(url, { method = 'GET', body } = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), VERIFY_TIMEOUT_MS);
+  try {
+    const res = await fetch(url, {
+      method,
+      signal: controller.signal,
+      redirect: 'follow',
+      headers: {
+        'user-agent': VERIFY_USER_AGENT,
+        accept: 'application/json',
+        ...(body !== undefined ? { 'content-type': 'application/json' } : {}),
+      },
+      ...(body !== undefined ? { body } : {}),
+    });
+    const text = await res.text();
+    let json = null;
+    try {
+      json = JSON.parse(text);
+    } catch {
+      // not JSON: a firewall page, a parked domain, a web app
+    }
+    return { status: res.status, json };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** A short reason for a transport failure: the code undici hides in `cause`. */
+function transportReason(err) {
+  if (err?.name === 'AbortError') return 'timeout';
+  return err?.cause?.code || err?.code || err?.message || 'error';
+}
+
+function hostOf(value) {
+  try {
+    return normDomain(new URL(value).hostname);
+  } catch {
+    return '';
+  }
+}
+
+/**
+ * Where this server's client API lives, or null. Candidates, in order: the
+ * client `.well-known` base_url, the bare domain, asra's server column, and
+ * the host in `.well-known/matrix/server`. The first one whose
+ * `/_matrix/client/versions` answers with a versions list wins. 213 of 1037
+ * cached servers 404ed the register probe at the bare domain; most no longer
+ * serve Matrix at all, a few only publish their host in the server
+ * well-known.
+ */
+async function findClientBase(entry) {
+  const candidates = [];
+  const add = (base) => {
+    if (base && !candidates.includes(base)) candidates.push(base);
+  };
+
+  try {
+    const wk = await requestJson(`https://${entry.name}/.well-known/matrix/client`);
+    const base = wk.json?.['m.homeserver']?.base_url;
+    if (typeof base === 'string' && /^https:\/\//i.test(base)) add(base.replace(/\/+$/, ''));
+  } catch {
+    // no client delegation: the common case
+  }
+  add(`https://${entry.name}`);
+  if (entry.client_domain) add(`https://${entry.client_domain}`);
+  try {
+    const wk = await requestJson(`https://${entry.name}/.well-known/matrix/server`);
+    const host = hostOf(`https://${wk.json?.['m.server'] ?? ''}`);
+    if (host) add(`https://${host}`);
+  } catch {
+    // no server delegation
+  }
+
+  let lastReason = 'no candidates';
+  for (const base of candidates) {
+    try {
+      const res = await requestJson(`${base}/_matrix/client/versions`);
+      if (res.status === 200 && Array.isArray(res.json?.versions)) return { base };
+      lastReason = `versions http ${res.status}`;
+    } catch (err) {
+      lastReason = transportReason(err);
+    }
+  }
+  return { base: null, reason: lastReason };
+}
+
+/**
+ * Whether the server at `base` takes sign-ups. Measured against servers whose
+ * answer is known (2026-12-20):
+ *   · matrix.org, tchncs.de: auth_metadata offers `create`  → open (OIDC);
+ *     their legacy endpoint says "Registration has been disabled" regardless
+ *   · chat.mozilla.org: auth_metadata offers only `login`   → closed (OIDC)
+ *   · POST /register {} → 401 with `flows`: open, unless every flow needs a
+ *     registration token (invite-only)
+ *   · POST /register {} → 403 with an errcode: closed
+ */
+async function classifyRegistration(base) {
+  for (const p of ['/_matrix/client/v1/auth_metadata', '/_matrix/client/unstable/org.matrix.msc2965/auth_metadata']) {
+    try {
+      const res = await requestJson(`${base}${p}`);
+      if (res.status === 200 && typeof res.json?.issuer === 'string') {
+        const prompts = res.json.prompt_values_supported;
+        const open = Array.isArray(prompts) && prompts.includes('create');
+        return { state: open ? 'open' : 'closed', how: 'oidc' };
+      }
+    } catch {
+      // try the next form, then the legacy endpoint
+    }
+  }
+
+  try {
+    const res = await requestJson(`${base}/_matrix/client/v3/register`, { method: 'POST', body: '{}' });
+    if (res.status === 401 && Array.isArray(res.json?.flows)) {
+      const flows = res.json.flows.map((f) => (Array.isArray(f?.stages) ? f.stages : []));
+      const tokenOnly =
+        flows.length > 0 && flows.every((stages) => stages.includes('m.login.registration_token'));
+      return tokenOnly ? { state: 'closed', how: 'token' } : { state: 'open', how: 'flows' };
+    }
+    if (res.status === 403 && typeof res.json?.errcode === 'string') {
+      return { state: 'closed', how: res.json.errcode };
+    }
+    return {
+      state: 'unknown',
+      how: `register http ${res.status}${res.json?.errcode ? ` ${res.json.errcode}` : ''}`,
+    };
+  } catch (err) {
+    return { state: 'unknown', how: transportReason(err) };
+  }
+}
+
+async function checkServer(entry) {
+  const found = await findClientBase(entry);
+  if (!found.base) {
+    // No Matrix client API at any candidate: gone, or down right now.
+    const transient = /timeout|ECONN|EAI_AGAIN|http 5\d\d/.test(found.reason);
+    return { state: transient ? 'unknown' : 'gone', how: found.reason };
+  }
+  return { ...(await classifyRegistration(found.base)), base: found.base };
+}
+
+/**
+ * Re-check every cached asra server and keep only those that take sign-ups.
+ * `previous` is the last run's per-server record (asra-checks.json); a server
+ * unreachable today stays published while its last confirmation is younger
+ * than VERIFY_GRACE_DAYS.
+ */
+async function verifyAsra(entries, previous) {
+  const now = new Date();
+  const nowIso = now.toISOString();
+  const checks = {};
+  const published = [];
+  const stats = { checked: entries.length, open: 0, closed: 0, gone: 0, unknown: 0, in_grace: 0 };
+
+  log(`asra: re-checking ${entries.length} cached servers for open registration…`);
+  const started = Date.now();
+  await mapLimit(entries, VERIFY_CONCURRENCY, async (entry) => {
+    const result = await checkServer(entry);
+    const before = previous[entry.name];
+    const lastOpen = result.state === 'open' ? nowIso : before?.last_open ?? null;
+    checks[entry.name] = {
+      state: result.state,
+      how: result.how,
+      checked_at: nowIso,
+      ...(lastOpen ? { last_open: lastOpen } : {}),
+    };
+    stats[result.state] += 1;
+
+    if (result.state === 'open') {
+      published.push({ ...entry, last_check: nowIso });
+      return;
+    }
+    if (result.state === 'closed' || !lastOpen) return;
+    const ageDays = (now.getTime() - new Date(lastOpen).getTime()) / 86_400_000;
+    if (ageDays <= VERIFY_GRACE_DAYS) {
+      stats.in_grace += 1;
+      published.push({ ...entry, last_check: lastOpen });
+    }
+  });
+
+  stats.published = published.length;
+  stats.dropped = entries.length - published.length;
+  log(
+    `asra: ${stats.open} open, ${stats.closed} closed, ${stats.gone} gone, ` +
+      `${stats.unknown} unreachable (${stats.in_grace} kept within ${VERIFY_GRACE_DAYS}d grace) ` +
+      `— publishing ${published.length} in ${Math.round((Date.now() - started) / 1000)}s`,
+  );
+  return { published, checks, stats: { ...stats, checked_at: nowIso } };
+}
+
+async function loadChecks() {
+  try {
+    return JSON.parse(await readFile(VERIFY_FILE, 'utf8')).servers ?? {};
+  } catch {
+    return {};
+  }
+}
+
+async function saveChecks(checks) {
+  await mkdir(CACHE_DIR, { recursive: true });
+  const sorted = Object.fromEntries(Object.entries(checks).sort(([a], [b]) => a.localeCompare(b)));
+  await writeFile(VERIFY_FILE, `${JSON.stringify({ servers: sorted }, null, 1)}\n`);
+}
+
+// ---------------------------------------------------------------------------
 // deduplication
 //
 // The three lists key on different things. asra and joinmatrix use the mxid
@@ -1005,6 +1247,15 @@ async function main() {
     loadSource('privacydev', parsePrivacyDev, { accept: 'text/csv,*/*' }),
   ]);
 
+  // asra is down: publish only the cached servers that still take sign-ups.
+  if (asraSrc.stale && asraSrc.count > 0) {
+    const { published, checks, stats } = await verifyAsra(asraSrc.data, await loadChecks());
+    await saveChecks(checks);
+    asraSrc.data = published;
+    asraSrc.count = published.length;
+    asraSrc.verification = stats;
+  }
+
   const live = [asraSrc, jmSrc, pdSrc].filter((s) => s.ok).length;
   if (live === 0 && asraSrc.count + jmSrc.count + pdSrc.count === 0) {
     throw new Error('every source failed and no cache exists — refusing to write an empty list');
@@ -1037,6 +1288,8 @@ async function main() {
       ...(s.via && s.via !== 'direct' ? { via: s.via } : {}),
       ...(s.error ? { error: s.error } : {}),
       ...(s.fetched_at ? { cached_at: s.fetched_at } : {}),
+      // A stale source whose servers were each re-checked this run (asra).
+      ...(s.verification ? { verification: s.verification } : {}),
       // Age of the cached copy, so consumers can tell a one-off blip from a
       // source that has genuinely gone away. An upstream being briefly slow is
       // routine; warning users about it every time is just noise.
@@ -1075,7 +1328,13 @@ async function main() {
     const age = s.cache_age_days;
     const how = Number.isFinite(age) ? `${age}d old` : 'no cache at all';
     const msg = `source ${s.id} is stale (${how}) — ${s.error ?? 'no error recorded'}`;
-    if (Number.isFinite(age) && age >= STALE_ALARM_DAYS) annotate('error', msg);
+    if (s.verification) {
+      annotate(
+        'warning',
+        `${msg}; its ${s.verification.checked} cached servers were re-checked this run, ` +
+          `${s.verification.published} still take sign-ups`,
+      );
+    } else if (Number.isFinite(age) && age >= STALE_ALARM_DAYS) annotate('error', msg);
     else annotate('warning', msg);
   }
 }
