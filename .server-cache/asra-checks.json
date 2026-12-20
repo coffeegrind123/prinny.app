@@ -1,0 +1,5756 @@
+{
+ "servers": {
+  "202425.xyz": {
+   "state": "gone",
+   "how": "ENETUNREACH",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "2046.mywire.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "2gather.community": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "3dns.eu": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "3x19.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "3zi.ru": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "42.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "828962.com": {
+   "state": "unknown",
+   "how": "ECONNRESET",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "a52.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "activism.international": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "adachi.work": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "administrieren.net": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "adminit.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "admint.club": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "admittansen.se": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "af-inventions.de": {
+   "state": "gone",
+   "how": "ENETUNREACH",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "affekt.digital": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "agora.fl.cr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "agrobio-bretagne.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "aipi.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "akkariin.moe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "aknapen.nl": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "allaine.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "allhandsactive.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "amalgam.cc": {
+   "state": "unknown",
+   "how": "versions http 525",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "amauryjoly.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "andromedaphoenix.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "andrue.asia": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "anomalous.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "anonlink.org": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "anticapitalist.party": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "antisocial.chat": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "antisocial.ly": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "app.oxygen.co.tz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "araiguma.space": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "arcanus.ungleich.cloud": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "archaeo.social": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "architectenterprises.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "asozial.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "astra-dev.online": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "atemosta.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "atpmatrix.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "atr0phy.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "attendees.fosdem.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "augsburg.one": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "authelia.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "auti.sm": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "automattic.com": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "aviator.modular.im": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "avocadosfrommexi.co": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "awoo.town": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "axessible.dev": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "axolotl.army": {
+   "state": "unknown",
+   "how": "versions http 503",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "basilisk.gallery": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "basketweavers.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bassin.club": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bayofrum.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "beam.watch": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "beardedtek.com": {
+   "state": "gone",
+   "how": "DEPTH_ZERO_SELF_SIGNED_CERT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bedrageri.dk": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bendini20.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bertbird.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bidetxe.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bidone.app": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bimseln.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bjdweck.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "blimps.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "blob.cat": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "boldair.buzz": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "boldcloud.no": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "brachmann.me": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "brams.dev": {
+   "state": "unknown",
+   "how": "versions http 500",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "brettjackson.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "brianmorrison.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bridge.mbasler.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "brobackmountain.love": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bruckbu.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "buntcomm.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "but.la": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "bwinf.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "bytea.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "c64.page": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "catboy.baby": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cepterhost.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cercleinfo.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chab.is": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chaostreff-osnabrueck.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.3033.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.alexanderesmith.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.baiersdorfer.info": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.bartho.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.batbro.us": {
+   "state": "gone",
+   "how": "versions http 401",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.beatty.family": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.ccgr.org": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.dilim.io": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.djharty.myhome-server.de": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.drk-essen.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.facb69.com.br": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.frennet.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.gazeley.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.ggirard.ca": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.gottagofast.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.havenisms.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.hnetne.com": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.hopto.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.kaki87.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.levap.su": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.mamutut.space": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.marimoko.biz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.mcmedia.cam": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.minerva-archive.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.netfog.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.nomeer.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.ottoclothing.in": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.paltian.net": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.pathsecho.quest": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.rfni.dev": {
+   "state": "unknown",
+   "how": "versions http 530",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.seatelgruop.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.semantic.works": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.stefanhogea.ro": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.timosl.de": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.vasar.io": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat.xirgo.ca": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chat2.dassystem.rocks": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chatapi.skyma.top": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chatencriptado.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chatlog.dk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chatnode.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chatserver.junyu33.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chatwire.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "chil.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chill.servebeer.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "christianlifefm.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "chums.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cirr.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cloud.cyph.lol": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cloud.olac.eu": {
+   "state": "gone",
+   "how": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "coding-place.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "comeinclasse.it": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "computer-leipzig.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "confessional.social": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "consoledated.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "continuwuity.rocks": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "conversence.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "corgichat.duckdns.org": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cornspace.su": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cosm.im": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "crafti-servi.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cryptolab.gtisc.gatech.edu": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cubeyond.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "customer1.chatcloud.net": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cyberpunk.army": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "cyconet.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "cyrilsebek.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "d-l.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dallasthe.dev": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "darkmoney.my": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "darksiders.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "das-labor.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dautreme.fr": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "davidudelson.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "davies.club": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ddhn324.ca": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "decentsocial.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "decred.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ded.haus": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "defencegeeks.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "definitionhub.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "demo.etke.host": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dendrite.kootstra.frl": {
+   "state": "gone",
+   "how": "versions http 400",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dendrite.matrix.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "depesche.brockenberg7.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "derjava.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "derpi.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dets.ch": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dewrito.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dhp.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dialtone.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "die-linke-bayern.de": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dimension.chat": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dimitrodam.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dirt.social": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "discuss.online": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "discuss.opensourceisawesome.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "disnuts.ignorelist.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "distrust.co": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "doctornet.ch": {
+   "state": "unknown",
+   "how": "ECONNREFUSED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "doorway.cblock.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dowdell.media": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "dragon-fly.club": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "drgnz.club": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "drk.chat": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dury.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "dzambala.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "e5n.cc": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ebhi.org": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ecotopiabiketour.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "electrologic.org": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "elevate.at": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "eliseomartelli.it": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "elynx.fr": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "em.amplifi.casa": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "emmaus.systems": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "end0.duckdns.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "enrico.wtf": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "enter.ilonagabor.de": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "enterthematrix.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "enzomtp.party": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "epics-controls.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "erfurt.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ericmigi.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "erlaan.se": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "espr.moe": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "estrogen.lgbt": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "exarius.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "exodus-project.ru": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ezisland.org": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "f2a.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "faggot.sh": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "fasoley.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "federated.coffee": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "fedi.bzh": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "finfando.pl": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "flc.world": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "floofy.tech": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "floyd.dk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "flying-snail-matrix.nsupdate.info": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "fmac.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "fosdem.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "fossi-chat.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "foundryenterprises.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "frens.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "frmsn.space": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "frontierfund.io": {
+   "state": "gone",
+   "how": "versions http 402",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "fulda.social": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "fullof.buzz": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "g24.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "galgame.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "galxy.top": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gamecom.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "gaube.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "geanix.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "geekoffice.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "gemeinsam.jetzt": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ghillaz.zapto.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ghotos.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "giveth.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "glasgow.social": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "glauca.space": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "globulous.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "gnubox.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gnulinux.club": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "goobers.online": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "goossens.ch": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gotempest.cn": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gradeycullins.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "grayarea.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "greensteps.cn": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "grep.chat": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "grin.hu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "grinkers.ddns.net": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "grips-it.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "grml.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gross.hosting": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "group.lt": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "guest.uni-graz.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "guillermo.asir.blog": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "gwaaf.rrze.fau.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "h.nul.ie": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ha-services.de": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ha5kfu.hu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hackflow.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hadan.social": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "halogen.city": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hamedina.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hangar.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "harting.dev": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hdev.im": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hecosida.de": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "heiss.be": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hej.im": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hekate.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hellug.gr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "helvetet.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hemme.dev": {
+   "state": "gone",
+   "how": "DEPTH_ZERO_SELF_SIGNED_CERT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "henger.ddnss.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hetforum.cfd": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hillion.co.uk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hive-mind.network": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hive.institute": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "holedo.com": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "home.qxczv.pw": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "home.tadris.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "home.zendit.digital": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "homeserver.augmy.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "honeywill.eu": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "horsentiers.fr": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "host171.ik.w-hs.de": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hot-chilli.im": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hoto.moe": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hq.sysadmin.directory": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hribhrib.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "hydrocube.space": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "hypha.earth": {
+   "state": "gone",
+   "how": "versions http 406",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "iamfree.day": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "idc.md": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "im-in.space": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "im.moec.top": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "im.skytel.ee": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "im.su.cvut.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "im.vrpnet.org": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "im.xoo.sh": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "imagisphe.re": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "immercord.de": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "inf.ethz.ch": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "infotrode.cloud": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "insecure.website": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "interim.website": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "internet-portal.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "intrusion.software": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "invisiblethingslab.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "io.proxion.de": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "iselius.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ishella.gay": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "it-syndik.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "itmecho.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "itplatinum.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "iuc.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "iusearchbtw.nl": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "jcaicedo.com": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jcalonso.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jeanrichou.ovh": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jensenwaud.com": {
+   "state": "gone",
+   "how": "versions http 402",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "jeremynobles.com": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "jeroenbreg.nl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jkuklok.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jluo.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "joaobarroso.com.br": {
+   "state": "gone",
+   "how": "versions http 406",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "jochum2.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "jonnybarnes.uk": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "jsquared.ems.host": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "juke.fr": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kabelkollektiv.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kaliex.space": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kavykhi.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kenxengineering.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "killcloud.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kivikakk.ee": {
+   "state": "gone",
+   "how": "versions http 406",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kizuna.moe": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kle.li": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "knightfallbr.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kobert.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "koett.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kompektiva.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "komunikator.exdjm.pl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kontrollpunkt7.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kootstra.frl": {
+   "state": "gone",
+   "how": "versions http 400",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kostovsky.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kotous.cz": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kqz.io": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kryp.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "kupl.xyz": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "kwolek.io": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ladiv.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "laeri.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lain.computer": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "launching.anuke.org": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "layova.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "lbbert.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lea.pet": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "leavepulse.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lgbtq.prg-radio.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "libreti.net": {
+   "state": "gone",
+   "how": "CERT_HAS_EXPIRED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "linkednode.fr": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "linsublim.com": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "llamarific.social": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "localleet.com": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lostpod.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "loutre.info": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lovesa.lt": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "luatic.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "luch-kino.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "luisguerrero.net": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "lun.ac": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "luongvu.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "m.deadcrab.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "m.dev.demo.sblm.pl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "m.edw.ai": {
+   "state": "unknown",
+   "how": "ECONNREFUSED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "m.ip-t.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "m.obshinaru.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "m.qlue.dev": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "m.spacedump.se": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "m1.ifvlab.com": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "m3ss4g3s.myddns87.ddnsgeek.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "madpro.world": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "magincia.cafe": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mail.wuast24.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mainframe.club": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "managedsecurity.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "marstrix.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "masaha.online": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "masenok.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mastodon.org.uk": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mat.dobiko.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mat.wastaken.xyz": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.0x09.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.3dns.eu": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.3mdeb.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.42degreesoffreedom.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.5i.gs": {
+   "state": "gone",
+   "how": "versions http 401",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.5ma.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.7wave.cz": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.abhikjain.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.adviser.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.afternow.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.afx-i.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.alcatraz-lev.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.alfredolin.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.anansi.site": {
+   "state": "unknown",
+   "how": "register http 500 M_UNKNOWN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.anghenfil.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.aniq.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.anonahost.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.antonson.tk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.aoasp.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.apemithrandir.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.armrus.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.arya.dogcraft.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.awful.engineer": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.azhedgehog.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.b0t.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bartsch.foo": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bastion-local.ru": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.batna.ir": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bavaria-group.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.beachcom.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bida.im": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.binwang.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.blackynet.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.blbecek.net": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bmops.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.breubeer.de": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.brnslr.be": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.bsmatrix.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.budem.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.c12r.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.c3re.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.camaxtil.org": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cameloot.xyz": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.canine.dance": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.casusbelli.live": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cavebeat.org": {
+   "state": "unknown",
+   "how": "register http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cfe.pm": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.chatsubo.cafe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cheesesnakes.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.chernigiv-rada.gov.ua": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cho.rocks": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cixoelectronic.pl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.codexus.ru": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.crowconclave.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.csn.tu-chemnitz.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.curiosity.page": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cybirdtech.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.cycasc.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.dcsmatrix.duckdns.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.delaylama.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.dev.obvious.tech": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.develissimo.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.devxy.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.donsid.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.dstwre.sh": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.dtris.moe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.dwbi.ca": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.e-netland.pl": {
+   "state": "gone",
+   "how": "DEPTH_ZERO_SELF_SIGNED_CERT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.easys-web.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ecsena.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.eddykk.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.egonetix.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.eletrica88.org": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.embar.xyz": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.enitg.no": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.enragedkodo.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ergonaut.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.eternitytech.fun": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.etersoft.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.eveco.re": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ezumi.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ffggrz.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.figucarolina.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.filco.dev": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.flixl.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.floranga.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.flow-host.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.foleosoft.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.forgeflow.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.freejolitos.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.fregram.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.friendattack.eu": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.frstgear.app": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gallows.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ganmon.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gargs.co": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gemeinsam.jetzt": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gjz010.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gloriosa.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.grin.hu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.groet-infra.nl": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.gruppeheat.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.haku.host": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.haringstad.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.heck.wtf": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.heuzef.com": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.hiabuto.net": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.hoodognik.ru": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.hopul.net": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.horse": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.hosting-rt.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.houseman.family": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.infosec-consult.com": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.inline.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.interhacker.space": {
+   "state": "unknown",
+   "how": "register http 500 M_UNKNOWN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.intri.cat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.itstall.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jagana.nl": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jcaicedo.com": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jeffcake.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jennes.dev": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jenot.info": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jester-designs.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jimchen.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.johandroid.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jones.dk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.joyboycloud.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jq.mk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.jsalex.media": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.juggler.jp": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kailand.cc": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kelzic.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kevbone.com": {
+   "state": "unknown",
+   "how": "ECONNREFUSED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kevinronceray.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.khajiit.de": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kherson.dcomm.net.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kompektiva.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kootstra.frl": {
+   "state": "gone",
+   "how": "versions http 400",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kultwiki.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kyengineer.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.kyiv.dcomm.net.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.l4f.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.l8x.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lain.ovh": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lanorg.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lant.uk": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.larix.com.pl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.laschinski.io": {
+   "state": "unknown",
+   "how": "ECONNREFUSED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.leftychan.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.leturcq.bzh": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lia-host0.ifw-dresden.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lightmajenta.duckdns.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.linuxrocker.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lolloandr.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.luisental.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lviv.dcomm.net.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.lxg2016.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.maechler.cloud": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.managedsecurity.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.matmoa.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.matt-edv.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mchost.fun": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mcjk.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.meissners.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.melin.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.metalbanana.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.minz.moe": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mjehosting.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mobile.care.dev.one4.cloud": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.moyu.lol": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mpq.mpg.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mtmq.no": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.muensterhack.de": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.multed.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.multiclan.ninja": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.musicsrv.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mvpts.at": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mxhdr.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mycloudservice.eu": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.myifn.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.mykolayiv.dcomm.net.ua": {
+   "state": "unknown",
+   "how": "register http 500 M_UNKNOWN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.myserver.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nave.house": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ndlug.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nekogenesis.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nerd2nerd.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.netzagentur.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.newan.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nixxda.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nrp-nautilus.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.numenor.pt": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nx-pod.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.nzcow.com": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.onepigayear.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.opencloud.lu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.openlab-augsburg.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.orangestar.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.orxnet.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.override.nl": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pabr.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.paglusch.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pangrand.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.paranoiasystem.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.paul-lukashuber.de": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pbertsch.de": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.peek1e.eu": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pfalz-mail.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pgrninc.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.phcn.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.phdss.site": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.philipsworkshop.dev": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.phsv.ru": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pieprzyk.it": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pierceportal.net": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pk-web.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.playstar.se": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.potatom.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.powernet.com.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.poweron.dk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.pretest-hsbo.tech": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.princelaw.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.privplace.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.proqsolutions.com": {
+   "state": "unknown",
+   "how": "register http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.proxima.cx": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.python-gsoc.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ranranhome.info": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.redmaus.io": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.regenass.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.reiners.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.riptec.host": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.rivne.dcomm.net.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.rocks": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.ronin-legacy.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.royalmessage777.click": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.rspears.me": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.rural-it.org": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.rustysoft.de": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.sandbox64.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.sbrrr.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.schleswig-holstein.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.sebastianwieser.de": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.sekaishift.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.selfhostedtools.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.shadowsquad.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.shredderfood.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.sigmatech.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.simmy.org": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.small-net.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.snct-gmbh.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.solarislightart.de": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.somedragons.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.spacesnek.rocks": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.str-core.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.strongtownssteinbach.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.taccon.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tdicyber.info": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.techtriage.guru": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.telesight.nl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.terminallabs.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.texo-it.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tgr.support": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.thehazel.life": {
+   "state": "unknown",
+   "how": "register http 500 M_UNKNOWN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.theholyroger.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.theroaringlion.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.theyoutubes.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tilos.hu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tinternet.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tjaardflix.de": {
+   "state": "unknown",
+   "how": "versions http 530",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.torbox.app": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.toya.moe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.traphouse.us": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.treff.top": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.trineria.fi": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tropicsoft.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.troyer.house": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tturna.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tyria.group": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tyto.org.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.tzm.community": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.unteraffen.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.v6.army": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.vedacrm.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.viklunds.nu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.vil.systems": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.vincze.work": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.vintessence.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.void-gaming.de": {
+   "state": "gone",
+   "how": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.vorrac.eu": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.voxvoltera.com": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.wateir.fr": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.webdevelop.pro": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.wiuma.de": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.wolfrevo.mywire.org": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.wolhuter.co.za": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.wolke7.freeit247.eu": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.xplod.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrix.zuul.no": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrixbox.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrixchat.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matrixserver.rnsworth.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "matsch.xyz": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "maze.st": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mb.notamusica.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mc.potato.rs": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mckinstry.ie": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mdanny82.selfhost.eu": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mechsploitation.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "meet.inboxsys.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mehdibekhtaoui.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "meissnercloud.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mellow.zone": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "melonbread.xyz": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "messagecloud.it": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "messaging.airtouch.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "messenger.org.ua": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "meszar.us": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "metavoxx-mx.net": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mex-1.pmobi.tech": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "microcultu.re": {
+   "state": "gone",
+   "how": "fetch failed",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mint-system.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mirlo.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mish.co": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mj-kiel.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "moe.onl": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "morrq.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mousehome.pro": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mrx.im": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "msgboost.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mstdn.social": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mt.f9l.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mtrx.1xxx.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mtrx.beatsnet.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mtx.dirkomatik.de": {
+   "state": "unknown",
+   "how": "ECONNRESET",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mucnet.eu": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "mx.675576.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mymatrix79.xavierscave.trade": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "myserver.cz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "mystic.horse": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nang.zom.im": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nathanael.us": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "naumimatrix.hopto.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nebendahl.eu": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "neet.rehab": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nehu.me": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nerdbridge.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "net.savva-balashov.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "netauthority.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "netzkraefte.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "newan.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "newport-fam.modular.im": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "newtrisko.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nezis.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nibbana.jp": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nicahabla.com": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nigzu.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nijbakker.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nimona.io": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nnik.dev": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nocoolnametom.com": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nopassaran.ru": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "normd.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "noyb.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nsprd.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nubits.com": {
+   "state": "unknown",
+   "how": "register http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nullmetal.hextress.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nxnet.pro": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "nynex.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "nzcow.com": {
+   "state": "closed",
+   "how": "token",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "obco.pro": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "offinity.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "okey.quest": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "onlyhumans.ai": {
+   "state": "gone",
+   "how": "versions http 401",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ont.network": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ontossh.eu.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "open-lab.dev": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "openrights.modular.im": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "organise.gay": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "orz.uno": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "otepoti.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "other.li": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "otter.cx": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "otterobservatory.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ottoahoniemi.fi": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ouppy.gay": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ozlabs.house": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "parlante.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pastwind.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "paulmartin.cloud": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pcriot.org": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "peptune.net": {
+   "state": "gone",
+   "how": "versions http 429",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "perl.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pesadevs.com": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "phelas.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "pilotmatrix.ru": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "piratenpartei.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pixelfed.cz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "plasmatrap.com": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "play-fmi.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "plock.social": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "plshug.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "plus.ec": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pogonip.chat": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "polkadot.builders": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pollinger.dev": {
+   "state": "unknown",
+   "how": "versions http 503",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "polymake.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pony.cx": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "poppi.cc": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "posthat.ca": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "poweron.dk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pramari.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pravdik.dev": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pridelands-after-dark.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "primordialhealth.coach": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "privacomm.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "privex.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "proclos.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "prometheus.physik.uni-kiel.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "pronostix.lu-cix.lu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "prosuwanted.ru": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "psjt.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "qauoc.mooo.com": {
+   "state": "gone",
+   "how": "CERT_HAS_EXPIRED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "qinformed.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "quantronics.group": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "quarteredcircle.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "r3d007.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "radratten.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "rainbowmateria.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "randomblend.com": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rankenste.in": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "rascals.online": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rayca.st": {
+   "state": "gone",
+   "how": "versions http 401",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "razzeman.hopto.org": {
+   "state": "unknown",
+   "how": "register http 500 M_UNKNOWN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rc.acidc0re.info": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "rdh27785.net": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rebru.ch": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "recosha.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "red.labor4.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "renegadeprojects.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "rhscz.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ride-thera.ems.host": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "riot.firechicken.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "riot.linxx.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "risingwind.me": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "robbinsa.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "roshless.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "roundtable.gearlandia.haus": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "routh.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rozel.app": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rrschat.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "rudoblack.de": {
+   "state": "unknown",
+   "how": "versions http 526",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "runeterra.be": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "rustch.at": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "ryan.su": {
+   "state": "unknown",
+   "how": "versions http 530",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "ryuu.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "s3home.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "saeumii.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "saluton.cc": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sankakucomplex.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sanyi.nl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "saucisseroyale.cc": {
+   "state": "unknown",
+   "how": "versions http 503",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "saved.video": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "savemy.name": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "saygex.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sbcloud.cc": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "schefczyk.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "schnatter.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "schoenenberg.dev": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "science.social": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "scopeapp.org": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sdkco.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "seatable.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "secnd.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "secure.tarheel.media": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "seedbeat.name": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sekbaer.de": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "serenityos.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sergmatrix.duckdns.org": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "serogaq.com": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "server.digitalesozialearbeit.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "server.matrix4ulm.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "server2.ledsys.co.uk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "shady.website": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shard.chat": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shark.pm": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shatteredsky.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sheep.cafe": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shimeji.cafe": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shishkin.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shredverse.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shreyaskishore.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shrou.de": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "shrug.pro": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sigterm.uk": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "silence.pudmed.ir": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sim.rooty.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "simon-tschoep.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "simplysecure.org": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sirbubbls.io": {
+   "state": "unknown",
+   "how": "versions http 503",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sk0.me": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "skaverat.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "slipstream.thebell.house": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "snack.investments": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "snowboardtechie.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "social.lol": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "social.pl": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "social.zell-mbc.com": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "society.bg": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "solidarmobil.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sorst.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "soykaf.org": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "space-bar.site": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "spqr2gang.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sroom.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "staging.m1.8fa.in": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "steinline.eu": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "stitchy.moe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "stop.pe": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "straub-cosmetics.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "stringer.live": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "strootje.com": {
+   "state": "gone",
+   "how": "versions http 406",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "studyhome.site": {
+   "state": "gone",
+   "how": "versions http 402",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "substantiel.fr": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "sudo.is": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "superhero.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sutcliffe.xyz": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "suversionelectronica.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "svitan.dev": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "swisstrix.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "sylfox.one": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "syn.hermetek.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.brak.space": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.esquiretheduke.nohost.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.jing8956.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.matoro.tk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.sa-chat.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.schrottfresser.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "synapse.xytes.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "syngate.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "t25b.com": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "talos.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "tankernn.eu": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tea-cats.co.uk": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "tecbeast.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "teh.entar.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tejat.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "the-b.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "thearcanum.net": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "thedagora.social": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "thedreamer.nl": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "theyoder.family": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "thick.rocks": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "thirdage.dev": {
+   "state": "closed",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tim-haist.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "tin-can.tech": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tok2.me": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "tonibot.ddns.net": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tortugas.ems.host": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "totoro.live": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "toucaenroller.fr": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "transcollie.mom": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "transfem.social": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "treestandk.com": {
+   "state": "unknown",
+   "how": "versions http 530",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "trinity.fhi.mpg.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "trinitymtrx.net": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "trivernis.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "trustroots.website": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tsukim.io": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "twilight.garden": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "twily.name": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "twistor.space": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "txt.dog": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "tycomster.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "tzcafe.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "uidd.de": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "unredacted.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "unteraffen.de": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "uplink.mit.edu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "urverbunden.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "utwente.io": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "valsania.it": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "veganism.social": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "verse.belltower.it": {
+   "state": "gone",
+   "how": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "vexillomancy.org": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "vigue.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "vivid.fish": {
+   "state": "gone",
+   "how": "versions http 401",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "vmst.io": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "vn-rtmessaging.rtcenter.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "vox.ms": {
+   "state": "open",
+   "how": "oidc",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "w3.to": {
+   "state": "gone",
+   "how": "ETIMEDOUT",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "w3f.dev": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "wachzwang.de": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wahrheit79.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wak-lab.org": {
+   "state": "gone",
+   "how": "CERT_HAS_EXPIRED",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "wasworld.xyz": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "wentao.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wesrc.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wetfish.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wheelswelded.com": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "whisper.tf": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "white.fm": {
+   "state": "gone",
+   "how": "versions http 403",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "wieloryb.eu": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wilywidgets.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wivodaim.ch": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "woini.men": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "woke.net": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wolffelectronicdesign.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wolke7.freeit247.eu": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "worldethicaldataforum.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wrycn.cloud": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "wsxc.fun": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "x3f200c.hopto.org": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "xi.ht": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "xmr.se": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "xn--c1ab0bm.org": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "xnode.chat": {
+   "state": "unknown",
+   "how": "versions http 502",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "xz3.dev": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "yaf.ai": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "yona.lu": {
+   "state": "closed",
+   "how": "M_FORBIDDEN",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "yorili.com": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "york-press.chat": {
+   "state": "open",
+   "how": "flows",
+   "checked_at": "2026-12-20T21:35:56.763Z",
+   "last_open": "2026-12-20T21:35:56.763Z"
+  },
+  "youjo.love": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "youmeet.cloud": {
+   "state": "gone",
+   "how": "ENOTFOUND",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "yyna.xyz": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zerox.digital": {
+   "state": "gone",
+   "how": "versions http 429",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zibbp.net": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zimage.com": {
+   "state": "unknown",
+   "how": "timeout",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zmiguel.me": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zns.moe": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zoes.is": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zonastro.com": {
+   "state": "gone",
+   "how": "versions http 404",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  },
+  "zoner.work": {
+   "state": "gone",
+   "how": "versions http 200",
+   "checked_at": "2026-12-20T21:35:56.763Z"
+  }
+ }
+}
