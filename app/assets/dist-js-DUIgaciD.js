@@ -1,0 +1,1 @@
+import{F as e}from"./index-DN-ewGyB.js";async function t(t=0){await e(`plugin:process|exit`,{code:t})}async function n(){await e(`plugin:process|restart`)}export{t as exit,n as relaunch};
