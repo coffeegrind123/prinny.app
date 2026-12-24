@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T11:35:36.356Z",
+ "generated_at": "2026-12-24T11:37:56.028Z",
  "refresh_interval_hours": 24,
  "counts": {
-  "total": 638,
-  "open_registration": 616,
+  "total": 635,
+  "open_registration": 613,
   "merged_from_multiple_sources": 16
  },
  "sources": [
@@ -13,21 +13,21 @@
    "url": "https://wiki.asra.gr/en:public_servers",
    "ok": false,
    "stale": true,
-   "count": 583,
+   "count": 580,
    "error": "Error: both routes failed — direct: Error: HTTP 502; proxy: Error: HTTP 502",
    "cached_at": "2026-10-21T09:23:33.398Z",
    "verification": {
     "checked": 1037,
-    "open": 561,
-    "closed": 64,
-    "gone": 326,
-    "unknown": 86,
-    "in_grace": 22,
-    "published": 583,
-    "dropped": 454,
-    "checked_at": "2026-12-23T11:32:42.049Z"
+    "open": 566,
+    "closed": 67,
+    "gone": 322,
+    "unknown": 82,
+    "in_grace": 14,
+    "published": 580,
+    "dropped": 457,
+    "checked_at": "2026-12-24T11:33:52.408Z"
    },
-   "cache_age_days": 63
+   "cache_age_days": 64
   },
   {
    "id": "joinmatrix",
@@ -41,7 +41,8 @@
    "url": "https://www.privacydev.net/matrix_instances.csv",
    "ok": true,
    "stale": false,
-   "count": 35
+   "count": 35,
+   "via": "proxy"
   }
  ],
  "servers": [
@@ -50,7 +51,7 @@
    "client_domain": "matrix.2gather.community",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -63,7 +64,7 @@
    "client_domain": "3x19.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -76,7 +77,7 @@
    "client_domain": "matrix.42.chat",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -89,7 +90,7 @@
    "client_domain": "chatserver.adachi.work",
    "software": "Synapse",
    "version": "1.148.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -102,7 +103,7 @@
    "client_domain": "matrix.adminit.cz",
    "software": "Synapse",
    "version": "1.132.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -134,7 +135,7 @@
    "client_domain": "agora.fl.cr",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -147,7 +148,7 @@
    "client_domain": "matrix.agrobio-bretagne.org",
    "software": "Synapse",
    "version": "1.78.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -160,7 +161,7 @@
    "client_domain": "aipi.chat",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -173,7 +174,7 @@
    "client_domain": "matrix.akkariin.moe",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -186,7 +187,7 @@
    "client_domain": "matrix.allaine.cc",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -199,7 +200,7 @@
    "client_domain": "matrix.allhandsactive.org",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -212,7 +213,7 @@
    "client_domain": "matrix.amauryjoly.fr",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -225,7 +226,7 @@
    "client_domain": "matrix.andromedaphoenix.space",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -238,7 +239,7 @@
    "client_domain": "matrix.andrue.asia",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -251,7 +252,7 @@
    "client_domain": "matrix.anomalous.dev",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -264,7 +265,7 @@
    "client_domain": "app.oxygen.co.tz",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -277,7 +278,7 @@
    "client_domain": "arcanus.matrix.ungleich.cloud",
    "software": "Synapse",
    "version": "1.157.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -290,7 +291,7 @@
    "client_domain": "matrix.archaeo.social",
    "software": "Synapse",
    "version": "1.135.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -303,7 +304,7 @@
    "client_domain": "architectenterprises.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -335,7 +336,7 @@
    "client_domain": "matrix.astra-dev.online",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -348,7 +349,7 @@
    "client_domain": "atpmatrix.com",
    "software": "Synapse",
    "version": "1.114.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -361,7 +362,7 @@
    "client_domain": "matrix.atr0phy.net",
    "software": "Synapse",
    "version": "1.130.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -374,7 +375,7 @@
    "client_domain": "fosdem-attendees.ems.host",
    "software": "Synapse",
    "version": "1.162.0+pro.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -387,7 +388,7 @@
    "client_domain": "augsburg.one",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -400,7 +401,7 @@
    "client_domain": "matrix.authelia.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -474,7 +475,7 @@
    "client_domain": "basketweavers.net",
    "software": "Dendrite",
    "version": "0.15.2+6cc2058",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -487,7 +488,7 @@
    "client_domain": "chrysaor.bayofrum.net",
    "software": "Synapse",
    "version": "1.85.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -500,7 +501,7 @@
    "client_domain": "matrix.bendini20.net",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -513,7 +514,7 @@
    "client_domain": "chat.bertbird.xyz",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -526,7 +527,7 @@
    "client_domain": "bidone.app",
    "software": "Synapse",
    "version": "1.114.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -539,7 +540,7 @@
    "client_domain": "matrix.bimseln.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -552,7 +553,7 @@
    "client_domain": "matrix.boldcloud.no",
    "software": "Synapse",
    "version": "1.87.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -591,7 +592,7 @@
    "client_domain": "bridge.mbasler.ch",
    "software": "Synapse",
    "version": "1.127.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -602,7 +603,7 @@
   {
    "name": "brobackmountain.love",
    "client_domain": "brobackmountain.love",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -615,7 +616,7 @@
    "client_domain": "matrix.rot1.bruckbu.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -639,7 +640,7 @@
    "client_domain": "synapse.bwinf.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -652,7 +653,7 @@
    "client_domain": "matrix.bytea.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -738,7 +739,7 @@
    "client_domain": "matrix.cepterhost.de",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -751,7 +752,7 @@
    "client_domain": "matrix.cercleinfo.space",
    "software": "Conduit",
    "version": "0.10.12",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -764,7 +765,7 @@
    "client_domain": "kool.chab.is",
    "software": "Synapse",
    "version": "1.135.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -777,7 +778,7 @@
    "client_domain": "matrix.chaostreff-osnabrueck.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -790,7 +791,7 @@
    "client_domain": "chat.3033.at",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -803,7 +804,7 @@
    "client_domain": "chat.alexanderesmith.com",
    "software": "Synapse",
    "version": "1.105.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -829,7 +830,7 @@
    "client_domain": "chat.bartho.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -842,7 +843,7 @@
    "client_domain": "chat.drk-essen.de",
    "software": "Synapse",
    "version": "1.108.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -855,7 +856,7 @@
    "client_domain": "chat.frennet.xyz",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -868,7 +869,7 @@
    "client_domain": "chat.gazeley.me",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -881,7 +882,7 @@
    "client_domain": "chat.gottagofast.fr",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -894,7 +895,7 @@
    "client_domain": "chat.havenisms.com",
    "software": "Synapse",
    "version": "1.109.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -907,7 +908,7 @@
    "client_domain": "chat.kaki87.net",
    "software": "Tuwunel",
    "version": "1.8.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -920,7 +921,7 @@
    "client_domain": "chat.levap.su",
    "software": "Synapse",
    "version": "1.80.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -933,7 +934,7 @@
    "client_domain": "chat.marimoko.biz",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -944,7 +945,7 @@
   {
    "name": "chat.mcmedia.cam",
    "client_domain": "chat.mcmedia.cam",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -957,7 +958,7 @@
    "client_domain": "chat.minerva-archive.org",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -970,7 +971,7 @@
    "client_domain": "chat.netfog.de",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -983,7 +984,7 @@
    "client_domain": "chat.nomeer.ru",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -996,7 +997,7 @@
    "client_domain": "chat.pathsecho.quest",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1009,7 +1010,7 @@
    "client_domain": "chat.seatelgruop.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1022,7 +1023,7 @@
    "client_domain": "matrix.chat.semantic.works",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1033,7 +1034,7 @@
   {
    "name": "chat.stefanhogea.ro",
    "client_domain": "chat.stefanhogea.ro",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1044,7 +1045,7 @@
   {
    "name": "chatencriptado.com",
    "client_domain": "chatencriptado.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1057,7 +1058,7 @@
    "client_domain": "chatlog.dk",
    "software": "Synapse",
    "version": "1.157.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1070,7 +1071,7 @@
    "client_domain": "chatnode.eu",
    "software": "Synapse",
    "version": "1.139.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1083,7 +1084,7 @@
    "client_domain": "chatserver.junyu33.me",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1120,7 +1121,7 @@
   {
    "name": "chil.at",
    "client_domain": "matrix.chil.at",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1133,7 +1134,7 @@
    "client_domain": "christianlifefm.com",
    "software": "Synapse",
    "version": "1.98.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1146,7 +1147,7 @@
    "client_domain": "chums.chat",
    "software": "Synapse",
    "version": "1.137.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1157,7 +1158,7 @@
   {
    "name": "cirr.com",
    "client_domain": "matrix.cirr.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1218,7 +1219,7 @@
    "client_domain": "matrix.coding-place.com",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1231,7 +1232,7 @@
    "client_domain": "matrix.comeinclasse.it",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1276,7 +1277,7 @@
    "client_domain": "chat.computer-leipzig.com",
    "software": "Synapse",
    "version": "1.95.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1289,7 +1290,7 @@
    "client_domain": "matrix.confessional.social",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1300,7 +1301,7 @@
   {
    "name": "consoledated.com",
    "client_domain": "matrix.consoledated.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1313,7 +1314,7 @@
    "client_domain": "continuwuity.rocks",
    "software": "continuwuity",
    "version": "26.9.1 (653c75147,b=continuwuity.rocks)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1326,7 +1327,7 @@
    "client_domain": "matrix.conversence.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1370,7 +1371,7 @@
    "client_domain": "matrix.cornspace.su",
    "software": "Synapse",
    "version": "1.152.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1383,7 +1384,7 @@
    "client_domain": "matrix.crafti-servi.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1423,7 +1424,7 @@
    "client_domain": "matrix.cyconet.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1436,7 +1437,7 @@
    "client_domain": "cyrilsebek.cz",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1449,7 +1450,7 @@
    "client_domain": "darkmoney.my",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1462,7 +1463,7 @@
    "client_domain": "chat.darksiders.me",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1475,7 +1476,7 @@
    "client_domain": "matrix.das-labor.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1488,7 +1489,7 @@
    "client_domain": "matrix.davies.club",
    "software": "Synapse",
    "version": "1.112.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1501,7 +1502,7 @@
    "client_domain": "matrix.ddhn324.ca",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1514,7 +1515,7 @@
    "client_domain": "matrix.decred.org",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1525,7 +1526,7 @@
   {
    "name": "ded.haus",
    "client_domain": "ded.haus",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1538,7 +1539,7 @@
    "client_domain": "defencegeeks.net",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1551,7 +1552,7 @@
    "client_domain": "matrix.definitionhub.com",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1564,7 +1565,7 @@
    "client_domain": "matrix.demo.etke.host",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1577,7 +1578,7 @@
    "client_domain": "dendrite.matrix.org",
    "software": "Dendrite",
    "version": "0.15.2+08cac1c",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1590,7 +1591,7 @@
    "client_domain": "depesche.brockenberg7.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1603,7 +1604,7 @@
    "client_domain": "element.derjava.cc",
    "software": "Conduit",
    "version": "0.10.11",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1615,7 +1616,7 @@
    "name": "derpi.eu",
    "client_domain": "matrix.derpi.eu",
    "software": "Construct",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1628,7 +1629,7 @@
    "client_domain": "matrix.dewrito.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -1674,7 +1675,7 @@
    "client_domain": "matrix.dhp.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1700,7 +1701,7 @@
    "client_domain": "matrix.dimitrodam.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1713,7 +1714,7 @@
    "client_domain": "matrix.discuss.online",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1726,7 +1727,7 @@
    "client_domain": "discuss.opensourceisawesome.com",
    "software": "Dendrite",
    "version": "0.15.2+e546df2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1739,7 +1740,7 @@
    "client_domain": "matrix.distrust.co",
    "software": "Synapse",
    "version": "1.139.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1783,7 +1784,7 @@
    "client_domain": "doorway.cblock.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1794,7 +1795,7 @@
   {
    "name": "dowdell.media",
    "client_domain": "chat.dowdell.media",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1807,7 +1808,7 @@
    "client_domain": "matrix.ecotopiabiketour.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1820,7 +1821,7 @@
    "client_domain": "matrix.electrologic.org",
    "software": "continuwuity",
    "version": "26.9.1 (046074bbc)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": false,
     "vanilla": true,
@@ -1863,7 +1864,7 @@
    "client_domain": "end0.duckdns.org",
    "software": "Synapse",
    "version": "1.125.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1876,7 +1877,7 @@
    "client_domain": "enrico.wtf",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1889,7 +1890,7 @@
    "client_domain": "enter.ilonagabor.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1902,7 +1903,7 @@
    "client_domain": "chat.epics-controls.org",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1915,7 +1916,7 @@
    "client_domain": "erfurt.chat",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1928,7 +1929,7 @@
    "client_domain": "matrix.erlaan.se",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -1941,7 +1942,7 @@
    "client_domain": "exarius.org",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -1977,7 +1978,7 @@
    "client_domain": "matrix.f2a.space",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2025,7 +2026,7 @@
   {
    "name": "fasoley.net",
    "client_domain": "fasoley.net",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2071,7 +2072,7 @@
    "client_domain": "flc.world",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2110,7 +2111,7 @@
    "client_domain": "matrix.floyd.dk",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2123,7 +2124,7 @@
    "client_domain": "flying-snail-matrix.nsupdate.info",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2136,7 +2137,7 @@
    "client_domain": "fosdem.ems.host",
    "software": "Synapse",
    "version": "1.162.0+pro.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2149,7 +2150,7 @@
    "client_domain": "matrix.fossi-chat.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2162,7 +2163,7 @@
    "client_domain": "matrix.foundryenterprises.cc",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2269,7 +2270,7 @@
    "client_domain": "matrix.frens.io",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2317,7 +2318,7 @@
    "client_domain": "matrix.g24.at",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -2364,7 +2365,7 @@
    "client_domain": "galgame.dev",
    "software": "Dendrite",
    "version": "0.15.2+08cac1c",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2377,7 +2378,7 @@
    "client_domain": "gamecom.ch",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2390,7 +2391,7 @@
    "client_domain": "gaube.chat",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2403,7 +2404,7 @@
    "client_domain": "matrix.geanix.com",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2416,7 +2417,7 @@
    "client_domain": "geekoffice.net",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2429,7 +2430,7 @@
    "client_domain": "matrix.gemeinsam.jetzt",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -2468,7 +2469,7 @@
    "client_domain": "matrix-ghillaz.zapto.org",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2481,7 +2482,7 @@
    "client_domain": "matrix.ghotos.eu",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2494,7 +2495,7 @@
    "client_domain": "glasgow.social",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -2532,7 +2533,7 @@
    "client_domain": "matrix.globulous.com",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2545,7 +2546,7 @@
    "client_domain": "gnulinux.club",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -2581,7 +2582,7 @@
   {
    "name": "grayarea.org",
    "client_domain": "matrix.grayarea.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2594,7 +2595,7 @@
    "client_domain": "matrix.greensteps.cn",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2607,7 +2608,7 @@
    "client_domain": "matrix.grin.hu",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2623,7 +2624,7 @@
    "client_domain": "matrix.grips-edv.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2636,7 +2637,7 @@
    "client_domain": "matrix.group.lt",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2649,7 +2650,7 @@
    "client_domain": "matrix.guest.uni-graz.at",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2662,7 +2663,7 @@
    "client_domain": "gwaaf.rrze.fau.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2675,7 +2676,7 @@
    "client_domain": "matrix.ha5kfu.hu",
    "software": "Synapse",
    "version": "1.149.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2688,7 +2689,7 @@
    "client_domain": "matrix.hadan.social",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2735,7 +2736,7 @@
    "client_domain": "matrix.hamedina.net",
    "software": "Synapse",
    "version": "1.131.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2748,7 +2749,7 @@
    "client_domain": "matrix.hangar.org",
    "software": "Synapse",
    "version": "1.138.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2795,7 +2796,7 @@
    "client_domain": "matrix.heiss.be",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2807,7 +2808,7 @@
    "name": "heizle.net",
    "client_domain": "heizle.net",
    "software": "Synapse",
-   "version": "1.167.1",
+   "version": "1.167.1.kiv",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -2834,7 +2835,7 @@
   {
    "name": "hej.im",
    "client_domain": "api.hej.im",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2845,7 +2846,7 @@
   {
    "name": "hekate.dev",
    "client_domain": "matrix.hekate.dev",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2858,7 +2859,7 @@
    "client_domain": "hellug.gr",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2871,7 +2872,7 @@
    "client_domain": "helvetet.eu",
    "software": "Synapse",
    "version": "1.131.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2884,7 +2885,7 @@
    "client_domain": "matrix.henger.ddnss.org",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2897,7 +2898,7 @@
    "client_domain": "hetforum.cfd",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2910,7 +2911,7 @@
    "client_domain": "matrix.hillion.co.uk",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2923,7 +2924,7 @@
    "client_domain": "home.tadris.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2936,7 +2937,7 @@
    "client_domain": "home.zendit.digital",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2949,7 +2950,7 @@
    "client_domain": "homeserver.augmy.org",
    "software": "Synapse",
    "version": "1.149.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -2962,7 +2963,7 @@
    "client_domain": "hot-chilli.im",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -3015,7 +3016,7 @@
    "client_domain": "hq.sysadmin.directory",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3028,7 +3029,7 @@
    "client_domain": "hribhrib.at",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3041,7 +3042,7 @@
    "client_domain": "iamfree.day",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3054,7 +3055,7 @@
    "client_domain": "matrix.idc.md",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3067,7 +3068,7 @@
    "client_domain": "matrix.moec.top",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3080,7 +3081,7 @@
    "client_domain": "im.skytel.ee",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3093,7 +3094,7 @@
    "client_domain": "im.su.cvut.cz",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3106,7 +3107,7 @@
    "client_domain": "im.xoo.sh",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3119,7 +3120,7 @@
    "client_domain": "imagisphe.re",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -3153,7 +3154,7 @@
    "client_domain": "synapse.internet-portal.cz",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3166,7 +3167,7 @@
    "client_domain": "m.itl.space",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3179,7 +3180,7 @@
    "client_domain": "matrix.it-syndik.at",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3192,7 +3193,7 @@
    "client_domain": "itplatinum.net",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3205,20 +3206,7 @@
    "client_domain": "iuc.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
-   "registration": {
-    "open": true
-   },
-   "sources": [
-    "asra"
-   ]
-  },
-  {
-   "name": "jcalonso.com",
-   "client_domain": "matrix.jcalonso.com",
-   "software": "Synapse",
-   "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3231,7 +3219,7 @@
    "client_domain": "matrix.jeanrichou.ovh",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3242,7 +3230,7 @@
   {
    "name": "jeroenbreg.nl",
    "client_domain": "matrix.jeroenbreg.nl",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3255,7 +3243,7 @@
    "client_domain": "matrix.jkuklok.net",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3268,7 +3256,7 @@
    "client_domain": "matrix.jochum2.de",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3313,7 +3301,7 @@
    "client_domain": "matrix.kabelkollektiv.de",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3326,7 +3314,7 @@
    "client_domain": "matrix.killcloud.net",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3339,7 +3327,7 @@
    "client_domain": "matrix.kle.li",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3352,7 +3340,7 @@
    "client_domain": "matrix.knightfallbr.com",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3365,7 +3353,7 @@
    "client_domain": "kobert.dev",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3378,7 +3366,7 @@
    "client_domain": "matrix.koett.ch",
    "software": "Synapse",
    "version": "1.135.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3391,7 +3379,7 @@
    "client_domain": "matrix.kompektiva.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3405,7 +3393,7 @@
   {
    "name": "komunikator.exdjm.pl",
    "client_domain": "komunikator.exdjm.pl",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3418,7 +3406,7 @@
    "client_domain": "kontrollpunkt7.de",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3431,7 +3419,7 @@
    "client_domain": "kostovsky.me",
    "software": "Dendrite",
    "version": "0.15.2+30638c2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3444,7 +3432,7 @@
    "client_domain": "ssl.kotous.cz",
    "software": "Synapse",
    "version": "1.162.0rc1",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3457,7 +3445,7 @@
    "client_domain": "matrix.kryp.de",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3470,7 +3458,7 @@
    "client_domain": "matrix.ladiv.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3496,7 +3484,7 @@
    "client_domain": "launching.anuke.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3509,7 +3497,7 @@
    "client_domain": "matrix.layova.dev",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3522,7 +3510,7 @@
    "client_domain": "lgbtq.prg-radio.org",
    "software": "Conduit",
    "version": "0.10.11",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3535,7 +3523,7 @@
    "client_domain": "matrix.libreti.net",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3546,7 +3534,7 @@
   {
    "name": "linkednode.fr",
    "client_domain": "linkednode.fr",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3559,7 +3547,7 @@
    "client_domain": "lostpod.me",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3572,7 +3560,7 @@
    "client_domain": "lovesa.lt",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3583,7 +3571,7 @@
   {
    "name": "luatic.net",
    "client_domain": "matrix.luatic.net",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3594,7 +3582,7 @@
   {
    "name": "luch-kino.ru",
    "client_domain": "matrix.luch-kino.ru",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3605,7 +3593,7 @@
   {
    "name": "m.deadcrab.de",
    "client_domain": "m.deadcrab.de",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3618,7 +3606,7 @@
    "client_domain": "m.dev.demo.sblm.pl",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3631,7 +3619,7 @@
    "client_domain": "m.edw.ai",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3657,7 +3645,7 @@
    "client_domain": "m.obshinaru.ru",
    "software": "Synapse",
    "version": "1.145.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3670,7 +3658,7 @@
    "client_domain": "m.spacedump.se",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3683,7 +3671,7 @@
    "client_domain": "m3ss4g3s.myddns87.ddnsgeek.com",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3696,7 +3684,7 @@
    "client_domain": "matrix.madpro.world",
    "software": "Dendrite",
    "version": "0.10.7",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3747,7 +3735,7 @@
    "client_domain": "managedsecurity.eu",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3773,7 +3761,7 @@
    "client_domain": "masenok.net",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3786,7 +3774,7 @@
    "client_domain": "mat.dobiko.net",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3799,7 +3787,7 @@
    "client_domain": "matrix.0x09.de",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3812,7 +3800,7 @@
    "client_domain": "matrix.3mdeb.com",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3825,7 +3813,7 @@
    "client_domain": "matrix.42degreesoffreedom.com",
    "software": "Synapse",
    "version": "1.138.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3838,7 +3826,7 @@
    "client_domain": "matrix.5ma.eu",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3851,7 +3839,7 @@
    "client_domain": "matrix.adviser.com",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3864,7 +3852,7 @@
    "client_domain": "matrix.afternow.io",
    "software": "Synapse",
    "version": "1.110.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3877,7 +3865,7 @@
    "client_domain": "matrix.afx-i.de",
    "software": "Synapse",
    "version": "1.123.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3890,7 +3878,7 @@
    "client_domain": "matrix.alcatraz-lev.com",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3903,7 +3891,7 @@
    "client_domain": "matrix.alfredolin.eu",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3916,7 +3904,7 @@
    "client_domain": "matrix.aniq.eu",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3929,7 +3917,7 @@
    "client_domain": "matrix.anonahost.com",
    "software": "Tuwunel",
    "version": "1.9.4",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3961,7 +3949,7 @@
    "client_domain": "matrix.antonson.tk",
    "software": "Synapse",
    "version": "1.114.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -3974,7 +3962,7 @@
    "client_domain": "matrix.aoasp.ru",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4005,7 +3993,7 @@
    "client_domain": "matrix.armrus.org",
    "software": "Synapse",
    "version": "1.135.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4018,7 +4006,7 @@
    "client_domain": "matrix.arya.dogcraft.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4031,7 +4019,7 @@
    "client_domain": "matrix.b0t.at",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4044,7 +4032,7 @@
    "client_domain": "matrix.batna.ir",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4057,7 +4045,7 @@
    "client_domain": "matrix.bavaria-group.ru",
    "software": "Synapse",
    "version": "1.100.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4070,7 +4058,7 @@
    "client_domain": "matrix.beachcom.org",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4101,7 +4089,7 @@
    "client_domain": "matrix.bida.im",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4114,7 +4102,7 @@
    "client_domain": "matrix.binwang.me",
    "software": "Synapse",
    "version": "1.129.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4127,7 +4115,7 @@
    "client_domain": "matrix.blackynet.de",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4151,7 +4139,7 @@
    "client_domain": "matrix.bmops.org",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4164,7 +4152,7 @@
    "client_domain": "matrix.bsmatrix.xyz",
    "software": "Synapse",
    "version": "1.116.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4177,7 +4165,7 @@
    "client_domain": "matrix.budem.de",
    "software": "Synapse",
    "version": "1.87.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4209,7 +4197,7 @@
    "client_domain": "matrix.c12r.org",
    "software": "Synapse",
    "version": "1.109.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4222,7 +4210,7 @@
    "client_domain": "matrix.c3re.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4235,7 +4223,7 @@
    "client_domain": "matrix.chatsubo.cafe",
    "software": "Conduit",
    "version": "0.8.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4248,7 +4236,7 @@
    "client_domain": "matrix.cheesesnakes.net",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4261,7 +4249,7 @@
    "client_domain": "matrix.cho.rocks",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4272,7 +4260,7 @@
   {
    "name": "matrix.cixoelectronic.pl",
    "client_domain": "matrix.cixoelectronic.pl",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4285,7 +4273,7 @@
    "client_domain": "matrix.crowconclave.dev",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4298,7 +4286,7 @@
    "client_domain": "matrix.csn.tu-chemnitz.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4309,7 +4297,7 @@
   {
    "name": "matrix.curiosity.page",
    "client_domain": "matrix.curiosity.page",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4322,7 +4310,7 @@
    "client_domain": "matrix.cybirdtech.com",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4335,7 +4323,7 @@
    "client_domain": "matrix.cycasc.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4346,7 +4334,7 @@
   {
    "name": "matrix.dcsmatrix.duckdns.org",
    "client_domain": "matrix.dcsmatrix.duckdns.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4359,7 +4347,7 @@
    "client_domain": "matrix.delaylama.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4370,7 +4358,7 @@
   {
    "name": "matrix.dev.obvious.tech",
    "client_domain": "matrix.dev.obvious.tech",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4383,7 +4371,7 @@
    "client_domain": "matrix.develissimo.com",
    "software": "Synapse",
    "version": "1.149.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4396,7 +4384,7 @@
    "client_domain": "matrix.devxy.io",
    "software": "Zendrite",
    "version": "dev",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4409,7 +4397,7 @@
    "client_domain": "matrix.donsid.net",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4422,7 +4410,7 @@
    "client_domain": "matrix.dtris.moe",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4453,7 +4441,7 @@
    "client_domain": "matrix.easys-web.de",
    "software": "Synapse",
    "version": "1.123.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4466,7 +4454,7 @@
    "client_domain": "matrix.ecsena.com",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4479,7 +4467,7 @@
    "client_domain": "matrix.egonetix.de",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4490,7 +4478,7 @@
   {
    "name": "matrix.enragedkodo.com",
    "client_domain": "matrix.enragedkodo.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4522,7 +4510,7 @@
    "client_domain": "matrix.ergonaut.space",
    "software": "Synapse",
    "version": "1.147.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4535,7 +4523,7 @@
    "client_domain": "matrix.etersoft.ru",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4548,7 +4536,7 @@
    "client_domain": "matrix.ezumi.xyz",
    "software": "Synapse",
    "version": "1.147.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4580,7 +4568,7 @@
    "client_domain": "matrix.ffggrz.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4591,7 +4579,7 @@
   {
    "name": "matrix.figucarolina.org",
    "client_domain": "matrix.figucarolina.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4604,7 +4592,7 @@
    "client_domain": "matrix.flixl.xyz",
    "software": "Synapse",
    "version": "1.63.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4617,7 +4605,7 @@
    "client_domain": "matrix.floranga.ru",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4630,7 +4618,7 @@
    "client_domain": "matrix.flow-host.space",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4643,7 +4631,7 @@
    "client_domain": "matrix.foleosoft.com",
    "software": "Synapse",
    "version": "1.139.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4656,7 +4644,7 @@
    "client_domain": "matrix.forgeflow.com",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4669,7 +4657,7 @@
    "client_domain": "matrix.freejolitos.com",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4682,7 +4670,7 @@
    "client_domain": "matrix.fregram.com",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4695,7 +4683,7 @@
    "client_domain": "matrix.frstgear.app",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4708,7 +4696,7 @@
    "client_domain": "matrix.gallows.dev",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4721,7 +4709,7 @@
    "client_domain": "matrix.ganmon.org",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4734,7 +4722,7 @@
    "client_domain": "matrix.gargs.co",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4747,7 +4735,7 @@
    "client_domain": "matrix.gjz010.com",
    "software": "Synapse",
    "version": "1.104.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4758,7 +4746,7 @@
   {
    "name": "matrix.gloriosa.space",
    "client_domain": "matrix.gloriosa.space",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4771,7 +4759,7 @@
    "client_domain": "matrix.gruppeheat.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4784,7 +4772,7 @@
    "client_domain": "matrix.haku.host",
    "software": "Synapse",
    "version": "1.137.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4797,7 +4785,7 @@
    "client_domain": "matrix.haringstad.com",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4810,7 +4798,7 @@
    "client_domain": "matrix-server.matrix.horse",
    "software": "continuwuity",
    "version": "0.5.3 (587abe9d)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4823,7 +4811,7 @@
    "client_domain": "matrix.hosting-rt.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4836,7 +4824,7 @@
    "client_domain": "matrix.houseman.family",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4849,7 +4837,7 @@
    "client_domain": "matrix.inline.de",
    "software": "Synapse",
    "version": "1.124.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4862,7 +4850,7 @@
    "client_domain": "matrix.interhacker.space",
    "software": "Synapse",
    "version": "1.152.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4875,7 +4863,7 @@
    "client_domain": "matrix.intri.cat",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4888,7 +4876,7 @@
    "client_domain": "matrix.itstall.de",
    "software": "Synapse",
    "version": "1.152.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4901,7 +4889,7 @@
    "client_domain": "matrix.jcaicedo.com",
    "software": "continuwuity",
    "version": "26.9.1 (090203c)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4917,7 +4905,7 @@
    "client_domain": "matrix.jeffcake.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4930,7 +4918,7 @@
    "client_domain": "matrix.jester-designs.com",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4943,7 +4931,7 @@
    "client_domain": "matrix.johandroid.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4956,7 +4944,7 @@
    "client_domain": "matrix.jones.dk",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4969,7 +4957,7 @@
    "client_domain": "matrix.joyboycloud.xyz",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4982,7 +4970,7 @@
    "client_domain": "matrix.jq.mk",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -4995,7 +4983,7 @@
    "client_domain": "matrix.jsalex.media",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5008,7 +4996,7 @@
    "client_domain": "matrix.juggler.jp",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5021,7 +5009,7 @@
    "client_domain": "matrix.kailand.cc",
    "software": "continuwuity",
    "version": "26.9.1 (046074b)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5034,7 +5022,7 @@
    "client_domain": "matrix.kelzic.xyz",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5047,7 +5035,7 @@
    "client_domain": "matrix.kherson.dcomm.net.ua",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5060,7 +5048,7 @@
    "client_domain": "matrix.kultwiki.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5073,7 +5061,7 @@
    "client_domain": "matrix.kyengineer.com",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5086,7 +5074,7 @@
    "client_domain": "matrix.kyiv.dcomm.net.ua",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5099,7 +5087,7 @@
    "client_domain": "matrix.l4f.cc",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5112,7 +5100,7 @@
    "client_domain": "matrix.l8x.cc",
    "software": "Synapse",
    "version": "1.145.0rc4",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5138,7 +5126,7 @@
    "client_domain": "matrix.lanorg.ru",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5149,7 +5137,7 @@
   {
    "name": "matrix.larix.com.pl",
    "client_domain": "matrix.larix.com.pl",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5162,7 +5150,7 @@
    "client_domain": "matrix.leftychan.net",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5175,7 +5163,7 @@
    "client_domain": "matrix.leturcq.bzh",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5188,7 +5176,7 @@
    "client_domain": "matrix.lia-host0.ifw-dresden.de",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5201,7 +5189,7 @@
    "client_domain": "matrix.lightmajenta.duckdns.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-20T21:35:56.763Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5214,7 +5202,7 @@
    "client_domain": "matrix.luisental.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5227,7 +5215,7 @@
    "client_domain": "matrix.lviv.dcomm.net.ua",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5240,7 +5228,7 @@
    "client_domain": "matrix.lxg2016.com",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5253,7 +5241,7 @@
    "client_domain": "matrix.maechler.cloud",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5266,7 +5254,7 @@
    "client_domain": "matrix.managedsecurity.eu",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5279,7 +5267,7 @@
    "client_domain": "matrix.matmoa.eu",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5290,7 +5278,7 @@
   {
    "name": "matrix.matt-edv.com",
    "client_domain": "matrix.matt-edv.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5303,7 +5291,7 @@
    "client_domain": "matrix.mchost.fun",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5314,7 +5302,7 @@
   {
    "name": "matrix.mcjk.cc",
    "client_domain": "matrix.gomola.dev",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5327,7 +5315,7 @@
    "client_domain": "matrix.meissners.me",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5340,7 +5328,7 @@
    "client_domain": "matrix.melin.org",
    "software": "Synapse",
    "version": "1.128.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5351,7 +5339,7 @@
   {
    "name": "matrix.metalbanana.net",
    "client_domain": "matrix.metalbanana.net",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5364,7 +5352,7 @@
    "client_domain": "matrix.mjehosting.com",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5375,7 +5363,7 @@
   {
    "name": "matrix.moyu.lol",
    "client_domain": "matrix.moyu.lol",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5401,7 +5389,7 @@
    "client_domain": "matrix.mtmq.no",
    "software": "Synapse",
    "version": "1.134.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5414,7 +5402,7 @@
    "client_domain": "matrix.multed.com",
    "software": "Synapse",
    "version": "1.148.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5425,7 +5413,7 @@
   {
    "name": "matrix.multiclan.ninja",
    "client_domain": "matrix.multiclan.ninja",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5438,7 +5426,7 @@
    "client_domain": "matrix.musicsrv.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5451,7 +5439,7 @@
    "client_domain": "matrix.mxhdr.net",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5464,7 +5452,7 @@
    "client_domain": "matrix.myifn.de",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5496,7 +5484,7 @@
    "client_domain": "matrix.nave.house",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5509,7 +5497,7 @@
    "client_domain": "matrix.ndlug.org",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5520,7 +5508,7 @@
   {
    "name": "matrix.nekogenesis.com",
    "client_domain": "matrix.nekogenesis.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5533,7 +5521,7 @@
    "client_domain": "matrix.nerd2nerd.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5546,7 +5534,7 @@
    "client_domain": "matrix.netzagentur.at",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5559,7 +5547,7 @@
    "client_domain": "matrix.newan.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5572,7 +5560,7 @@
    "client_domain": "matrix.nixxda.net",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5585,7 +5573,7 @@
    "client_domain": "matrix.nrp-nautilus.io",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5598,7 +5586,7 @@
    "client_domain": "matrix.numenor.pt",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5611,7 +5599,7 @@
    "client_domain": "matrix.nx-pod.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5624,7 +5612,7 @@
    "client_domain": "matrix.onepigayear.de",
    "software": "Synapse",
    "version": "1.111.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5637,7 +5625,7 @@
    "client_domain": "matrix.opencloud.lu",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5650,7 +5638,7 @@
    "client_domain": "matrix.openlab-augsburg.de",
    "software": "Dendrite",
    "version": "0.15.2+e546df2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5663,7 +5651,7 @@
    "client_domain": "matrix.orangestar.dev",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5703,7 +5691,7 @@
    "client_domain": "matrix.orxnet.org",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5716,7 +5704,7 @@
    "client_domain": "matrix.pabr.de",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5729,7 +5717,7 @@
    "client_domain": "matrix.paglusch.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5740,7 +5728,7 @@
   {
    "name": "matrix.pangrand.fr",
    "client_domain": "matrix.pangrand.fr",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5753,7 +5741,7 @@
    "client_domain": "matrix.pfalz-mail.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5766,7 +5754,7 @@
    "client_domain": "matrix.pgrninc.com",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5779,7 +5767,7 @@
    "client_domain": "matrix.phcn.de",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5792,7 +5780,7 @@
    "client_domain": "matrix.pk-web.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5805,7 +5793,7 @@
    "client_domain": "matrix.playstar.se",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5837,7 +5825,7 @@
    "client_domain": "matrix.potatom.ru",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5850,7 +5838,7 @@
    "client_domain": "matrix.powernet.com.ru",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5863,7 +5851,7 @@
    "client_domain": "matrix.poweron.dk",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5879,7 +5867,7 @@
    "client_domain": "matrix.pretest-hsbo.tech",
    "software": "Synapse",
    "version": "1.117.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5892,7 +5880,7 @@
    "client_domain": "matrix.princelaw.com",
    "software": "Synapse",
    "version": "1.126.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5903,7 +5891,7 @@
   {
    "name": "matrix.privplace.ru",
    "client_domain": "matrix.privplace.ru",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5916,7 +5904,7 @@
    "client_domain": "matrix.proxima.cx",
    "software": "Synapse",
    "version": "1.142.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5929,7 +5917,7 @@
    "client_domain": "matrix.python-gsoc.org",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5942,7 +5930,7 @@
    "client_domain": "matrix.ranranhome.info",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5955,7 +5943,7 @@
    "client_domain": "matrix.regenass.ch",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5968,7 +5956,7 @@
    "client_domain": "matrix.reiners.io",
    "software": "Synapse",
    "version": "1.144.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5981,7 +5969,7 @@
    "client_domain": "matrix.riptec.host",
    "software": "Synapse",
    "version": "1.123.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -5994,7 +5982,7 @@
    "client_domain": "matrix.rivne.dcomm.net.ua",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6007,7 +5995,7 @@
    "client_domain": "synapse.matrix.rocks",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6033,7 +6021,7 @@
    "client_domain": "matrix.royalmessage777.click",
    "software": "Synapse",
    "version": "1.143.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6046,7 +6034,7 @@
    "client_domain": "matrix.sandbox64.at",
    "software": "Synapse",
    "version": "1.162.0 (b=master,6410363)",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6059,7 +6047,7 @@
    "client_domain": "matrix.sbrrr.net",
    "software": "Synapse",
    "version": "1.90.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6072,7 +6060,7 @@
    "client_domain": "matrix.schleswig-holstein.de",
    "software": "Synapse",
    "version": "1.135.0+pro.4",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6085,7 +6073,7 @@
    "client_domain": "matrix.sekaishift.eu",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6098,7 +6086,7 @@
    "client_domain": "matrix.shadowsquad.org",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6111,7 +6099,7 @@
    "client_domain": "matrix.shredderfood.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6124,7 +6112,7 @@
    "client_domain": "matrix.sigmatech.de",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6137,7 +6125,7 @@
    "client_domain": "matrix.small-net.net",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6150,7 +6138,7 @@
    "client_domain": "matrix.snct-gmbh.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6163,7 +6151,7 @@
    "client_domain": "matrix.der.gs",
    "software": "Dendrite",
    "version": "0.14.1+40bef6a",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6176,7 +6164,7 @@
    "client_domain": "matrix.str-core.org",
    "software": "Conduit",
    "version": "0.10.15",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6189,7 +6177,7 @@
    "client_domain": "matrix.strongtownssteinbach.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6202,7 +6190,7 @@
    "client_domain": "matrix.taccon.com",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6215,7 +6203,7 @@
    "client_domain": "matrix.tdicyber.info",
    "software": "Synapse",
    "version": "1.137.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6239,7 +6227,7 @@
    "client_domain": "matrix.terminallabs.com",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6272,7 +6260,7 @@
    "client_domain": "matrix.texo-it.de",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6285,7 +6273,7 @@
    "client_domain": "matrix.tgr.support",
    "software": "Synapse",
    "version": "1.128.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6298,7 +6286,7 @@
    "client_domain": "matrix.theholyroger.com",
    "software": "Synapse",
    "version": "1.116.0rc1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6309,7 +6297,7 @@
   {
    "name": "matrix.theyoutubes.com",
    "client_domain": "matrix.theyoutubes.com",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6322,7 +6310,7 @@
    "client_domain": "matrix.tilos.hu",
    "software": "Synapse",
    "version": "1.71.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6335,7 +6323,7 @@
    "client_domain": "matrix.tinternet.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6368,7 +6356,7 @@
    "client_domain": "matrix.torbox.app",
    "software": "Synapse",
    "version": "1.121.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6381,7 +6369,7 @@
    "client_domain": "matrix.toya.moe",
    "software": "Conduit",
    "version": "0.8.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6392,7 +6380,7 @@
   {
    "name": "matrix.treff.top",
    "client_domain": "matrix.treff.top",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6405,7 +6393,7 @@
    "client_domain": "matrix.trineria.fi",
    "software": "Synapse",
    "version": "1.104.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6416,7 +6404,7 @@
   {
    "name": "matrix.troyer.house",
    "client_domain": "matrix.troyer.house",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6429,7 +6417,7 @@
    "client_domain": "matrix.tturna.com",
    "software": "Synapse",
    "version": "1.152.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6442,7 +6430,7 @@
    "client_domain": "matrix.tyria.group",
    "software": "Synapse",
    "version": "1.119.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6455,7 +6443,7 @@
    "client_domain": "matrix.tyto.org.ua",
    "software": "Synapse",
    "version": "1.108.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6468,7 +6456,7 @@
    "client_domain": "matrix.tzm.community",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6498,7 +6486,7 @@
   {
    "name": "matrix.unteraffen.de",
    "client_domain": "matrix.unteraffen.de",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6511,7 +6499,7 @@
    "client_domain": "matrix.v6.army",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6522,7 +6510,7 @@
   {
    "name": "matrix.vedacrm.com",
    "client_domain": "matrix.vedacrm.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6535,7 +6523,7 @@
    "client_domain": "matrix.viklunds.nu",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6548,7 +6536,7 @@
    "client_domain": "matrix.vil.systems",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6561,7 +6549,7 @@
    "client_domain": "matrix.vincze.work",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6574,7 +6562,7 @@
    "client_domain": "matrix.vintessence.com",
    "software": "Synapse",
    "version": "1.128.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6587,7 +6575,7 @@
    "client_domain": "matrix.webdevelop.pro",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6600,7 +6588,7 @@
    "client_domain": "matrix.wolhuter.co.za",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6611,7 +6599,7 @@
   {
    "name": "matrix.xplod.de",
    "client_domain": "matrix.xplod.de",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6624,7 +6612,7 @@
    "client_domain": "matrix.zuul.no",
    "software": "Synapse",
    "version": "1.112.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6637,7 +6625,7 @@
    "client_domain": "matrix.matrixbox.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6650,7 +6638,7 @@
    "client_domain": "matrixchat.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6664,7 +6652,7 @@
   {
    "name": "matrixserver.rnsworth.com",
    "client_domain": "matrixserver.rnsworth.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6677,7 +6665,7 @@
    "client_domain": "matrix.mb.notamusica.com",
    "software": "Synapse",
    "version": "1.121.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6690,7 +6678,7 @@
    "client_domain": "mckinstry.ie",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6703,7 +6691,7 @@
    "client_domain": "chat.mechsploitation.org",
    "software": "Synapse",
    "version": "1.147.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6716,20 +6704,7 @@
    "client_domain": "meet.inboxsys.net",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
-   "registration": {
-    "open": true
-   },
-   "sources": [
-    "asra"
-   ]
-  },
-  {
-   "name": "mehdibekhtaoui.com",
-   "client_domain": "matrix.mehdibekhtaoui.com",
-   "software": "Synapse",
-   "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6742,7 +6717,7 @@
    "client_domain": "matrix.meissnercloud.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6753,7 +6728,7 @@
   {
    "name": "messagecloud.it",
    "client_domain": "synapse.messagecloud.it",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6766,7 +6741,7 @@
    "client_domain": "messaging.airtouch.me",
    "software": "Synapse",
    "version": "1.90.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6779,7 +6754,7 @@
    "client_domain": "messenger.org.ua",
    "software": "Synapse",
    "version": "1.129.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6792,7 +6767,7 @@
    "client_domain": "matrix.meszar.us",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6803,7 +6778,7 @@
   {
    "name": "mex-1.pmobi.tech",
    "client_domain": "mex-1.pmobi.tech",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6835,7 +6810,7 @@
    "client_domain": "matrix.mint-system.com",
    "software": "Synapse",
    "version": "1.157.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6848,7 +6823,7 @@
    "client_domain": "matrix.mirlo.org",
    "software": "Synapse",
    "version": "1.121.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6861,7 +6836,7 @@
    "client_domain": "matrix.mj-kiel.de",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6874,7 +6849,7 @@
    "client_domain": "matrix.morrq.com",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6887,7 +6862,7 @@
    "client_domain": "matrix.mrx.im",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6900,7 +6875,7 @@
    "client_domain": "matrix.mt.f9l.ru",
    "software": "Synapse",
    "version": "1.137.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6913,7 +6888,7 @@
    "client_domain": "mtrx.1xxx.ru",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -6926,7 +6901,7 @@
    "client_domain": "mtrx.beatsnet.com",
    "software": "Synapse",
    "version": "1.138.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7008,7 +6983,7 @@
    "client_domain": "mx.675576.xyz",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7021,7 +6996,7 @@
    "client_domain": "mymatrix79.xavierscave.trade",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7034,7 +7009,7 @@
    "client_domain": "matrix.myserver.cz",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7048,7 +7023,7 @@
   {
    "name": "nang.zom.im",
    "client_domain": "nang.zom.im",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7061,7 +7036,7 @@
    "client_domain": "matrix.nathanael.us",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7074,7 +7049,7 @@
    "client_domain": "naumisynapse.hopto.org",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7087,7 +7062,7 @@
    "client_domain": "synapse.neet.rehab",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7100,7 +7075,7 @@
    "client_domain": "nehu.me",
    "software": "Synapse",
    "version": "1.78.0",
-   "last_check": "2026-12-21T11:53:54.414Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7111,7 +7086,7 @@
   {
    "name": "net.savva-balashov.me",
    "client_domain": "net.savva-balashov.me",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7154,7 +7129,7 @@
    "client_domain": "matrix.netauthority.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7167,7 +7142,7 @@
    "client_domain": "matrix.netzkraefte.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7180,7 +7155,7 @@
    "client_domain": "matrix.newtrisko.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7192,7 +7167,7 @@
    "name": "nhjkl.com",
    "client_domain": "nhjkl.com",
    "software": "Synapse",
-   "version": "1.167.1",
+   "version": "1.167.1.kiv",
    "registration": {
     "open": true,
     "vanilla": false,
@@ -7221,7 +7196,7 @@
    "client_domain": "nibbana.jp",
    "software": "Synapse",
    "version": "1.158.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7234,7 +7209,7 @@
    "client_domain": "matrix.nigzu.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7245,7 +7220,7 @@
   {
    "name": "nopassaran.ru",
    "client_domain": "nopassaran.ru",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7325,7 +7300,7 @@
   {
    "name": "normd.de",
    "client_domain": "normd.de",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7338,20 +7313,7 @@
    "client_domain": "noyb.io",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
-   "registration": {
-    "open": true
-   },
-   "sources": [
-    "asra"
-   ]
-  },
-  {
-   "name": "nsprd.dev",
-   "client_domain": "matrix.nsprd.dev",
-   "software": "Dendrite",
-   "version": "0.15.2+e546df2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7364,7 +7326,7 @@
    "client_domain": "nullmetal.hextress.net",
    "software": "Synapse",
    "version": "1.140.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7377,7 +7339,7 @@
    "client_domain": "synapse.nynex.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7437,7 +7399,7 @@
    "client_domain": "matrix.offinity.io",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7450,7 +7412,7 @@
    "client_domain": "okey.quest",
    "software": "Synapse",
    "version": "1.119.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7463,7 +7425,7 @@
    "client_domain": "ont.network",
    "software": "Dendrite",
    "version": "0.14.0+8396e76",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7476,7 +7438,7 @@
    "client_domain": "matrix.otepoti.dev",
    "software": "Synapse",
    "version": "1.72.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7489,7 +7451,7 @@
    "client_domain": "matrix.ouppy.gay",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7502,7 +7464,7 @@
    "client_domain": "matrix.parlante.de",
    "software": "Synapse",
    "version": "1.143.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7515,7 +7477,7 @@
    "client_domain": "pastwind.org",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7528,7 +7490,7 @@
    "client_domain": "chat.paulmartin.cloud",
    "software": "Synapse",
    "version": "1.148.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7541,7 +7503,7 @@
    "client_domain": "pcriot.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7554,7 +7516,7 @@
    "client_domain": "matrix.perl.org",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7567,7 +7529,7 @@
    "client_domain": "matrix.pesadevs.com",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7616,7 +7578,7 @@
    "client_domain": "pilotmatrix.ru",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7629,7 +7591,7 @@
    "client_domain": "matrix.piratenpartei.ch",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7642,7 +7604,7 @@
    "client_domain": "plus.ec",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7655,7 +7617,7 @@
    "client_domain": "matrix.polkadot.builders",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7668,7 +7630,7 @@
    "client_domain": "matrix.polymake.org",
    "software": "Synapse",
    "version": "1.156.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7679,7 +7641,7 @@
   {
    "name": "pony.cx",
    "client_domain": "pony.cx",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7692,7 +7654,7 @@
    "client_domain": "matrix.pramari.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7705,7 +7667,7 @@
    "client_domain": "matrix.pravdik.dev",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7718,7 +7680,7 @@
    "client_domain": "pridelands-after-dark.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7731,7 +7693,7 @@
    "client_domain": "privacomm.net",
    "software": "Synapse",
    "version": "1.116.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7776,7 +7738,7 @@
    "client_domain": "matrix.privex.io",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7789,7 +7751,7 @@
    "client_domain": "proclos.com",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7802,7 +7764,7 @@
    "client_domain": "matrix.prometheus.physik.uni-kiel.de",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7815,7 +7777,7 @@
    "client_domain": "pronostix.lu-cix.lu",
    "software": "Synapse",
    "version": "1.142.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7859,7 +7821,7 @@
    "client_domain": "matrix.psjt.org",
    "software": "Synapse",
    "version": "1.136.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7871,7 +7833,7 @@
    "name": "pub.solar",
    "client_domain": "matrix.pub.solar",
    "software": "Synapse",
-   "version": "1.165.0",
+   "version": "1.167.1",
    "registration": {
     "open": false,
     "vanilla": false,
@@ -7897,7 +7859,7 @@
    "ipv6": true,
    "sliding_sync": true,
    "online_status": 2,
-   "ver_status": 0,
+   "ver_status": 2,
    "room_directory": -1,
    "sources": [
     "joinmatrix"
@@ -7939,7 +7901,7 @@
   {
    "name": "r3d007.com",
    "client_domain": "matrix.r3d007.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7952,7 +7914,7 @@
    "client_domain": "matrix.radratten.de",
    "software": "Synapse",
    "version": "1.146.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7965,7 +7927,7 @@
    "client_domain": "matrix.rankenste.in",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7976,7 +7938,7 @@
   {
    "name": "razzeman.hopto.org",
    "client_domain": "razzeman.hopto.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -7989,7 +7951,7 @@
    "client_domain": "rc.acidc0re.info",
    "software": "Synapse",
    "version": "1.152.1",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8002,7 +7964,7 @@
    "client_domain": "recosha.com",
    "software": "Synapse",
    "version": "1.122.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8015,7 +7977,7 @@
    "client_domain": "red.labor4.ch",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8028,7 +7990,7 @@
    "client_domain": "renegadeprojects.com",
    "software": "Synapse",
    "version": "1.136.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8041,7 +8003,7 @@
    "client_domain": "rhscz.eu",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8054,7 +8016,7 @@
    "client_domain": "riot.firechicken.net",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8067,7 +8029,7 @@
    "client_domain": "riot.linxx.net",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8080,7 +8042,7 @@
    "client_domain": "matrix.robbinsa.me",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8127,7 +8089,7 @@
    "client_domain": "roundtable.gearlandia.haus",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8138,7 +8100,7 @@
   {
    "name": "rrschat.org",
    "client_domain": "rrschat.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8151,7 +8113,7 @@
    "client_domain": "rustch.at",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8164,7 +8126,7 @@
    "client_domain": "matrix.ryuu.eu",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8177,7 +8139,7 @@
    "client_domain": "matrix.s3home.xyz",
    "software": "Synapse",
    "version": "1.64.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8188,7 +8150,7 @@
   {
    "name": "sankakucomplex.com",
    "client_domain": "matrix.sankakucomplex.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8236,7 +8198,7 @@
    "client_domain": "matrix.sanyi.nl",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8249,7 +8211,7 @@
    "client_domain": "matrix.savemy.name",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8262,7 +8224,7 @@
    "client_domain": "matrix.saygex.xyz",
    "software": "Synapse",
    "version": "1.145.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8273,7 +8235,7 @@
   {
    "name": "sbcloud.cc",
    "client_domain": "mtx.sbcloud.cc",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8286,7 +8248,7 @@
    "client_domain": "synapse.schefczyk.net",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8310,7 +8272,7 @@
   {
    "name": "seatable.io",
    "client_domain": "matrix.seatable.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8323,7 +8285,7 @@
    "client_domain": "matrix.secnd.me",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8334,7 +8296,7 @@
   {
    "name": "seedbeat.name",
    "client_domain": "matrix.seedbeat.name",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8360,7 +8322,7 @@
    "client_domain": "sergmatrix.duckdns.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8373,7 +8335,7 @@
    "client_domain": "server.digitalesozialearbeit.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8386,7 +8348,7 @@
    "client_domain": "server.matrix4ulm.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8399,7 +8361,7 @@
    "client_domain": "server2.ledsys.co.uk",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8439,7 +8401,7 @@
    "client_domain": "silence.pudmed.ir",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8452,7 +8414,7 @@
    "client_domain": "sim.rooty.fr",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8496,7 +8458,7 @@
   {
    "name": "slipstream.thebell.house",
    "client_domain": "slipstream.thebell.house",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8509,7 +8471,7 @@
    "client_domain": "matrix.snowboardtechie.com",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8522,7 +8484,7 @@
    "client_domain": "matrix.solidarmobil.de",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8535,7 +8497,7 @@
    "client_domain": "matrix.space-bar.site",
    "software": "Synapse",
    "version": "1.145.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8548,7 +8510,7 @@
    "client_domain": "matrix.spqr2gang.com",
    "software": "Synapse",
    "version": "1.135.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8561,7 +8523,7 @@
    "client_domain": "matrix.sroom.de",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8572,7 +8534,7 @@
   {
    "name": "staging.m1.8fa.in",
    "client_domain": "staging.m1.8fa.in",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8585,7 +8547,7 @@
    "client_domain": "matrix.stitchy.moe",
    "software": "Zendrite",
    "version": "v3.4.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8598,7 +8560,7 @@
    "client_domain": "stop.pe",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8611,7 +8573,7 @@
    "client_domain": "matrix.straub-cosmetics.de",
    "software": "Synapse",
    "version": "1.112.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8624,7 +8586,7 @@
    "client_domain": "matrix.sudo.is",
    "software": "Synapse",
    "version": "1.121.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8635,7 +8597,7 @@
   {
    "name": "superhero.com",
    "client_domain": "matrix.superhero.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8648,7 +8610,7 @@
    "client_domain": "matrix.sutcliffe.xyz",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8661,7 +8623,7 @@
    "client_domain": "swisstrix.ch",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8674,7 +8636,7 @@
    "client_domain": "syn.hermetek.com",
    "software": "Synapse",
    "version": "1.151.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8687,7 +8649,7 @@
    "client_domain": "synapse.brak.space",
    "software": "Synapse",
    "version": "1.116.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8700,7 +8662,7 @@
    "client_domain": "synapse.esquiretheduke.nohost.me",
    "software": "Synapse",
    "version": "1.160.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8713,7 +8675,7 @@
    "client_domain": "synapse.jing8956.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8724,7 +8686,7 @@
   {
    "name": "synapse.matoro.tk",
    "client_domain": "synapse.matoro.tk",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8737,7 +8699,7 @@
    "client_domain": "synapse.sa-chat.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8750,7 +8712,7 @@
    "client_domain": "synapse.xytes.net",
    "software": "Synapse",
    "version": "1.150.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8763,7 +8725,7 @@
    "client_domain": "syngate.fr",
    "software": "Synapse",
    "version": "1.128.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8818,7 +8780,7 @@
    "client_domain": "matrix.talos.chat",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8878,7 +8840,7 @@
    "client_domain": "tea-cats.co.uk",
    "software": "Synapse",
    "version": "1.154.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8910,7 +8872,7 @@
    "client_domain": "matrix.tejat.net",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8954,7 +8916,7 @@
    "client_domain": "matrix.the-b.org",
    "software": "Synapse",
    "version": "1.145.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8967,7 +8929,7 @@
    "client_domain": "thedagora.social",
    "software": "Synapse",
    "version": "1.159.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8980,7 +8942,7 @@
    "client_domain": "synapse.thedreamer.nl",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -8993,7 +8955,7 @@
    "client_domain": "matrix.theyoder.family",
    "software": "Synapse",
    "version": "1.155.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9035,7 +8997,7 @@
   {
    "name": "tim-haist.com",
    "client_domain": "matrix.tim-haist.com",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9048,7 +9010,7 @@
    "client_domain": "matrix.tok2.me",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9061,7 +9023,7 @@
    "client_domain": "matrix.toucaenroller.fr",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9074,7 +9036,7 @@
    "client_domain": "trinity.fhi.mpg.de",
    "software": "Synapse",
    "version": "1.157.2",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9087,7 +9049,7 @@
    "client_domain": "twily.name",
    "software": "Synapse",
    "version": "1.136.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9100,7 +9062,7 @@
    "client_domain": "tycomster.com",
    "software": "Synapse",
    "version": "1.153.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9113,7 +9075,7 @@
    "client_domain": "matrix.unredacted.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true,
     "vanilla": true,
@@ -9149,7 +9111,7 @@
    "client_domain": "uplink.mit.edu",
    "software": "Synapse",
    "version": "1.118.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9162,7 +9124,7 @@
    "client_domain": "matrix.snt.utwente.nl",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9175,7 +9137,7 @@
    "client_domain": "synapse.valsania.it",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9186,7 +9148,7 @@
   {
    "name": "vn-rtmessaging.rtcenter.org",
    "client_domain": "vn-rtmessaging.rtcenter.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9199,7 +9161,7 @@
    "client_domain": "vox.ms",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9212,7 +9174,7 @@
    "client_domain": "matrix.wachzwang.de",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9225,7 +9187,7 @@
    "client_domain": "wahrheit79.com",
    "software": "Synapse",
    "version": "1.129.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9238,7 +9200,7 @@
    "client_domain": "m.wentao.org",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9251,7 +9213,7 @@
    "client_domain": "matrix.wesrc.com",
    "software": "Synapse",
    "version": "1.132.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9264,7 +9226,7 @@
    "client_domain": "matrix.wetfish.chat",
    "software": "Synapse",
    "version": "1.137.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9277,7 +9239,7 @@
    "client_domain": "balade.wieloryb.eu",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9290,7 +9252,7 @@
    "client_domain": "wilywidgets.com",
    "software": "Synapse",
    "version": "1.163.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9303,7 +9265,7 @@
    "client_domain": "synapse.wivodaim.ch",
    "software": "Synapse",
    "version": "1.161.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9314,7 +9276,7 @@
   {
    "name": "woke.net",
    "client_domain": "matrix.woke.net",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9327,7 +9289,7 @@
    "client_domain": "wolffelectronicdesign.com",
    "software": "Synapse",
    "version": "1.141.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9338,7 +9300,7 @@
   {
    "name": "worldethicaldataforum.org",
    "client_domain": "matrix.worldethicaldataforum.org",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9351,7 +9313,7 @@
    "client_domain": "matrix.wrycn.cloud",
    "software": "Synapse",
    "version": "1.147.1",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9364,7 +9326,7 @@
    "client_domain": "wsxc.fun",
    "software": "Synapse",
    "version": "1.130.0",
-   "last_check": "2026-12-22T11:41:20.738Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9377,7 +9339,7 @@
    "client_domain": "x3f200c.hopto.org",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9423,7 +9385,7 @@
    "client_domain": "matrix.yaf.ai",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9463,7 +9425,7 @@
    "client_domain": "chat.yorili.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9476,7 +9438,7 @@
    "client_domain": "york-press.chat",
    "software": "Synapse",
    "version": "1.97.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
@@ -9489,7 +9451,7 @@
    "client_domain": "matrix.zimage.com",
    "software": "Synapse",
    "version": "1.162.0",
-   "last_check": "2026-12-23T11:32:42.049Z",
+   "last_check": "2026-12-24T11:33:52.408Z",
    "registration": {
     "open": true
    },
