@@ -1,0 +1,178 @@
+/* Shared by / and /servers/. Colours are the app's own Dark and Light themes. */
+@font-face {
+  font-family: Inter;
+  src: url(/assets/inter-latin-wght-normal.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* site.js sets data-theme: the system's, or a choice made on the page. Dark without it. */
+:root {
+  color-scheme: dark;
+  --canvas: #1a1a1a;
+  --page: #262626;
+  --inset: #333333;
+  --raised: #3e3e3e;
+  --ink: #f2f2f2;
+  --ink-2: #bdbdbd;
+  --primary: #bdb6ec;
+  --on-primary: #2c2843;
+  --link: #99c7ff;
+  --good: #85e0ba;
+  --bad: #e69d9d;
+  --line: color-mix(in srgb, var(--ink) 12%, transparent);
+  --edge: color-mix(in srgb, var(--ink) 20%, transparent);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --canvas: #f2f2f2;
+  --page: #ffffff;
+  --inset: #f2f2f2;
+  --raised: #ffffff;
+  --ink: #000000;
+  --ink-2: #4a4a4a;
+  --primary: #1858d5;
+  --on-primary: #ffffff;
+  --link: #005fd4;
+  --good: #006b3e;
+  --bad: #c40e0e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* display on a class would otherwise win over the attribute */
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 17px/1.5 Inter, sans-serif;
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+p {
+  color: var(--ink-2);
+  max-width: 60ch;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  align-items: center;
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.top a {
+  color: var(--ink-2);
+  text-decoration: none;
+  font-size: 15px;
+  line-height: 44px;
+}
+
+.top a:hover,
+.top a[aria-current] {
+  color: var(--ink);
+}
+
+.top .brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-right: auto;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+  background: var(--raised);
+  color: var(--ink);
+  font: 500 15px Inter, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: var(--ink);
+}
+
+.btn.primary,
+.btn[aria-pressed='true'] {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.foot {
+  border-top: 1px solid var(--line);
+  padding: 24px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+@media (max-width: 640px) {
+  .top {
+    padding: 10px 18px;
+  }
+
+  .top .brand {
+    flex-basis: 100%;
+  }
+}
