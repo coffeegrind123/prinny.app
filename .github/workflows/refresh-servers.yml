@@ -84,7 +84,19 @@ jobs:
           fi
           COUNT=$(node -p "require('./api/servers.json').counts.total")
           git commit -m "Refresh server list — ${COUNT} servers [skip ci]"
-          git push
+          # Building the list takes minutes, and a webapp deploy may push in the
+          # meantime. It only touches app/, so replay this commit on top of it.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            echo "::warning::push attempt $attempt failed; replaying on the current main"
+            sleep $((attempt * 3))
+            git fetch origin main || continue
+            git rebase FETCH_HEAD
+          done
+          echo "::error::could not push the server list"
+          exit 1
 
       # Deliberately AFTER the push: a source that has served nothing but cache
       # for days is a real problem, but the fresh data from the sources that DO
