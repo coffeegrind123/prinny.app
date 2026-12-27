@@ -3,10 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#0b0b10" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)" />
 
-    <title>Public Matrix servers — Prinny Client</title>
+    <title>Public Matrix servers | Prinny</title>
     <meta
       name="description"
       content="A combined, deduplicated list of public Matrix homeservers with open registration, merged daily from asra.gr, joinmatrix.org and privacydev.net."
@@ -26,77 +27,33 @@
     <meta property="og:image" content="https://prinny.app/assets/icon-256.png" />
     <meta name="twitter:card" content="summary" />
 
+    <link rel="preload" href="/assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js"></script>
     <style>
-      :root {
-        color-scheme: dark;
-        --bg: #0b0b10;
-        --surface: #14141c;
-        --surface-2: #1c1c26;
-        --text: #e8e8ef;
-        --muted: #9b9bb0;
-        --accent: #f5b342;
-        --good: #6ee7a8;
-        --bad: #f8867f;
-        --border: rgba(255, 255, 255, 0.08);
-        font-family:
-          ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        margin: 0;
-        padding: 0;
-        background: var(--bg);
-        color: var(--text);
-      }
-
-      body {
-        padding: 3rem 1.5rem 6rem;
-      }
-
       main {
-        max-width: 1100px;
+        max-width: 1148px;
         margin: 0 auto;
-      }
-
-      a {
-        color: var(--accent);
-      }
-
-      .back {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-        color: var(--muted);
-        text-decoration: none;
-        font-size: 0.9rem;
-      }
-
-      .back:hover {
-        color: var(--text);
+        padding: 48px 24px 72px;
       }
 
       h1 {
-        font-size: clamp(1.75rem, 4vw, 2.5rem);
+        font-size: clamp(30px, 4vw, 44px);
+        line-height: 1.15;
         letter-spacing: -0.02em;
-        margin: 1.25rem 0 0.5rem;
+        font-weight: 600;
+        margin: 0 0 12px;
       }
 
-      p.lede {
-        color: var(--muted);
-        line-height: 1.6;
-        margin: 0 0 0.5rem;
-        max-width: 60rem;
+      .lede {
+        margin-bottom: 8px;
       }
 
       .meta {
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.85rem;
         margin: 0 0 2rem;
+        max-width: none;
       }
 
       /* ---- controls ---- */
@@ -111,11 +68,12 @@
 
       input[type='search'],
       select {
-        background: var(--surface);
-        color: var(--text);
-        border: 1px solid var(--border);
-        border-radius: 0.6rem;
-        padding: 0.6rem 0.8rem;
+        background: var(--page);
+        color: var(--ink);
+        border: 1px solid var(--edge);
+        border-radius: 8px;
+        min-height: 44px;
+        padding: 0 0.8rem;
         font: inherit;
         font-size: 0.95rem;
       }
@@ -127,7 +85,7 @@
 
       input[type='search']:focus,
       select:focus {
-        outline: 2px solid var(--accent);
+        outline: 2px solid var(--link);
         outline-offset: 1px;
       }
 
@@ -142,32 +100,33 @@
         display: inline-flex;
         align-items: center;
         gap: 0.4rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 999px;
-        padding: 0.4rem 0.8rem;
+        background: var(--page);
+        border: 1px solid var(--edge);
+        border-radius: 8px;
+        min-height: 36px;
+        padding: 0 0.8rem;
         font-size: 0.85rem;
-        color: var(--muted);
+        color: var(--ink-2);
         cursor: pointer;
         user-select: none;
       }
 
       .toggle:hover {
-        border-color: var(--accent);
+        border-color: var(--ink);
       }
 
       .toggle input {
-        accent-color: var(--accent);
+        accent-color: var(--primary);
         margin: 0;
       }
 
       .toggle:has(input:checked) {
-        color: var(--text);
-        border-color: var(--accent);
+        color: var(--ink);
+        border-color: var(--primary);
       }
 
       .count {
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.875rem;
         margin-bottom: 0.75rem;
       }
@@ -176,9 +135,9 @@
 
       .table-wrap {
         overflow-x: auto;
-        border: 1px solid var(--border);
-        border-radius: 0.75rem;
-        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--page);
       }
 
       table {
@@ -190,38 +149,52 @@
       thead th {
         position: sticky;
         top: 0;
-        background: var(--surface-2);
+        background: var(--inset);
         text-align: left;
         font-weight: 600;
         white-space: nowrap;
-        padding: 0.7rem 0.8rem;
-        border-bottom: 1px solid var(--border);
+        padding: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      thead button {
+        width: 100%;
+        min-height: 44px;
+        padding: 0 0.8rem;
+        border: 0;
+        background: none;
+        color: inherit;
+        font: inherit;
+        text-align: left;
         cursor: pointer;
-        user-select: none;
       }
 
-      thead th:hover {
-        color: var(--accent);
+      thead button:hover {
+        text-decoration: underline;
       }
 
-      thead th[aria-sort='ascending']::after {
+      thead button:focus-visible {
+        outline-offset: -2px;
+      }
+
+      thead th[aria-sort='ascending'] button::after {
         content: ' ▲';
         font-size: 0.7em;
       }
 
-      thead th[aria-sort='descending']::after {
+      thead th[aria-sort='descending'] button::after {
         content: ' ▼';
         font-size: 0.7em;
       }
 
       tbody td {
         padding: 0.6rem 0.8rem;
-        border-bottom: 1px solid var(--border);
+        border-bottom: 1px solid var(--line);
         vertical-align: top;
       }
 
       tbody tr:hover {
-        background: rgba(255, 255, 255, 0.03);
+        background: color-mix(in srgb, var(--ink) 3%, transparent);
       }
 
       .name {
@@ -230,16 +203,20 @@
       }
 
       .desc {
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.82rem;
         margin-top: 0.2rem;
         max-width: 32rem;
       }
 
       .sub {
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.8rem;
-        word-break: break-all;
+        overflow-wrap: anywhere;
+      }
+
+      th[data-sort='client_domain'] {
+        min-width: 16rem;
       }
 
       .badges {
@@ -254,20 +231,20 @@
         text-transform: uppercase;
         letter-spacing: 0.03em;
         padding: 0.15rem 0.4rem;
-        border-radius: 0.35rem;
-        border: 1px solid var(--border);
-        color: var(--muted);
+        border-radius: 4px;
+        border: 1px solid var(--line);
+        color: var(--ink-2);
         white-space: nowrap;
       }
 
       .badge.good {
         color: var(--good);
-        border-color: rgba(110, 231, 168, 0.35);
+        border-color: color-mix(in srgb, var(--good) 35%, transparent);
       }
 
       .badge.bad {
         color: var(--bad);
-        border-color: rgba(248, 134, 127, 0.35);
+        border-color: color-mix(in srgb, var(--bad) 35%, transparent);
       }
 
       .nowrap {
@@ -278,23 +255,12 @@
       .status {
         padding: 3rem 1rem;
         text-align: center;
-        color: var(--muted);
+        color: var(--ink-2);
       }
 
       .more {
-        display: block;
-        margin: 1.25rem auto 0;
-        background: var(--surface);
-        color: var(--text);
-        border: 1px solid var(--border);
-        border-radius: 0.75rem;
-        padding: 0.7rem 1.4rem;
-        font: inherit;
-        cursor: pointer;
-      }
-
-      .more:hover {
-        border-color: var(--accent);
+        display: flex;
+        margin: 20px auto 0;
       }
 
       .sources {
@@ -306,9 +272,9 @@
 
       .source {
         flex: 1 1 14rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 0.6rem;
+        background: var(--page);
+        border: 1px solid var(--line);
+        border-radius: 8px;
         padding: 0.75rem 0.9rem;
       }
 
@@ -318,15 +284,15 @@
       }
 
       .source .n {
-        color: var(--text);
+        color: var(--ink);
         font-size: 1.35rem;
-        font-weight: 700;
+        font-weight: 600;
         line-height: 1.1;
       }
 
       .source .s {
         font-size: 0.78rem;
-        color: var(--muted);
+        color: var(--ink-2);
         margin-top: 0.15rem;
       }
 
@@ -339,12 +305,11 @@
       }
 
       .notice {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-left: 3px solid var(--accent);
-        border-radius: 0.5rem;
+        background: var(--page);
+        border: 1px solid var(--line);
+        border-radius: 8px;
         padding: 0.75rem 1rem;
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.875rem;
         margin-bottom: 1.25rem;
       }
@@ -361,9 +326,9 @@
       }
 
       details {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 0.6rem;
+        background: var(--page);
+        border: 1px solid var(--line);
+        border-radius: 8px;
         padding: 0.75rem 1rem;
         margin-bottom: 0.6rem;
       }
@@ -374,48 +339,102 @@
       }
 
       details p {
-        color: var(--muted);
+        color: var(--ink-2);
         line-height: 1.6;
         margin: 0.6rem 0 0;
       }
 
-      footer {
+      .note {
         margin-top: 3rem;
-        color: var(--muted);
+        color: var(--ink-2);
         font-size: 0.85rem;
         line-height: 1.6;
       }
 
       @media (max-width: 640px) {
-        .desc {
+        main {
+          padding: 32px 18px 48px;
+        }
+
+        .toggle {
+          min-height: 44px;
+        }
+
+        /* A row becomes a block with the column names written beside the values. */
+        thead {
           display: none;
+        }
+
+        table,
+        tbody,
+        tr,
+        td {
+          display: block;
+        }
+
+        tbody tr {
+          padding: 12px 14px;
+          border-bottom: 1px solid var(--line);
+        }
+
+        tbody td {
+          padding: 0;
+          border: 0;
+        }
+
+        tbody td[data-label] {
+          display: flex;
+          gap: 8px;
+          margin-top: 6px;
+          font-size: 0.85rem;
+        }
+
+        tbody td[data-label]::before {
+          content: attr(data-label);
+          flex: 0 0 84px;
+          color: var(--ink-2);
+        }
+
+        tbody .status,
+        tbody .empty {
+          padding: 32px 0;
         }
       }
     </style>
   </head>
   <body>
+    <header class="top">
+      <a class="brand" href="/"><img src="/assets/icon-128.png" width="32" height="32" alt="" />Prinny</a>
+      <a href="/#look">Look Around</a>
+      <a href="/#does">Features</a>
+      <a href="/#phone">Phone</a>
+      <a href="/#get">Download</a>
+      <a href="/servers/" aria-current="page">Servers</a>
+      <a href="https://github.com/coffeegrind123/prinny-client">Source</a>
+    </header>
+
     <main>
-      <a class="back" href="/">← Prinny Client</a>
       <h1>Public Matrix servers</h1>
       <p class="lede">
         Every Matrix homeserver with open registration that we can find, merged and deduplicated
-        from three independent lists and refreshed daily. This is not a recommendation — it is
-        just the data. Pick carefully.
+        from three independent lists and refreshed daily. A server being listed is not a
+        recommendation.
       </p>
       <p class="meta" id="meta">Loading…</p>
 
-      <div id="sources"></div>
+      <div class="sources" id="sources"></div>
       <div id="notices"></div>
 
       <div class="controls">
         <input
           type="search"
           id="q"
+          aria-label="Filter servers"
           placeholder="Filter by name, software, ISP, country, description…"
           autocomplete="off"
           spellcheck="false"
         />
-        <select id="software">
+        <select id="software" aria-label="Software">
           <option value="">Any software</option>
         </select>
       </div>
@@ -431,17 +450,17 @@
         <label class="toggle"><input type="checkbox" id="f-detail" /> Has details</label>
       </div>
 
-      <p class="count" id="count"></p>
+      <p class="count" id="count" role="status"></p>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th data-sort="name" aria-sort="ascending">Name</th>
-              <th data-sort="client_domain">Server</th>
-              <th data-sort="software">Software</th>
-              <th data-sort="version">Version</th>
-              <th data-sort="last_check">Last check</th>
+              <th data-sort="name" aria-sort="ascending"><button type="button">Name</button></th>
+              <th data-sort="client_domain"><button type="button">Server</button></th>
+              <th data-sort="software"><button type="button">Software</button></th>
+              <th data-sort="version"><button type="button">Version</button></th>
+              <th data-sort="last_check"><button type="button">Last check</button></th>
             </tr>
           </thead>
           <tbody id="rows">
@@ -452,7 +471,7 @@
         </table>
       </div>
 
-      <button class="more" id="more" hidden>Show more</button>
+      <button class="btn more" type="button" id="more" hidden>Show more</button>
 
       <section class="faq">
         <h2>Questions</h2>
@@ -510,9 +529,9 @@
         <details>
           <summary>I'm unhappy with my server</summary>
           <p>
-            You can move an existing account to a different homeserver with the
-            <a href="https://ems.element.io/tools/matrix-migration">Element migration tool</a>.
-            Note that this does not move your message history.
+            A Matrix account cannot be moved to another server. Make a new account on the server you
+            want, invite it to your rooms from the old one, and give it the same power level where
+            you are an admin. Message history stays readable from the old account.
           </p>
         </details>
 
@@ -520,7 +539,7 @@
           <summary>Please remove my server / this data is wrong</summary>
           <p>
             We only mirror the three upstream lists — corrections have to go to whichever of them
-            carries your server (its badges are shown in the Name column). Once the upstream drops
+            carries your server (its badges are shown under the name). Once the upstream drops
             or fixes an entry, the change lands here within 24 hours. If something is wrong with
             the merge itself, please
             <a href="https://github.com/coffeegrind123/prinny.app/issues">open an issue</a>.
@@ -528,12 +547,16 @@
         </details>
       </section>
 
-      <footer>
+      <p class="note">
         Merged daily from asra.gr, joinmatrix.org and privacydev.net. No endorsement is implied by
         inclusion, and no guarantee is made that the list is complete or correct. Raw data:
         <a href="/api/servers.json">/api/servers.json</a>.
-      </footer>
+      </p>
     </main>
+
+    <footer class="foot">
+      AGPL-3.0-only. Built on <a href="https://github.com/cinnyapp/cinny">Cinny</a>.
+    </footer>
 
     <script>
       (function () {
@@ -727,10 +750,16 @@
           tr.appendChild(tdName);
 
           // --- remaining cells
-          tr.appendChild(text('td', 'sub', s.client_domain || ''));
-          tr.appendChild(text('td', 'nowrap', s.software || '—'));
-          tr.appendChild(text('td', 'nowrap', s.version || '—'));
-          tr.appendChild(text('td', 'nowrap sub', fmtDate(s.last_check)));
+          [
+            ['Server', 'sub', s.client_domain],
+            ['Software', 'nowrap', s.software],
+            ['Version', 'nowrap', s.version],
+            ['Last check', 'nowrap sub', fmtDate(s.last_check)],
+          ].forEach(function (cell) {
+            var td = text('td', cell[1], cell[2] || '—');
+            td.dataset.label = cell[0]; // the column's name on phones, where the head is hidden
+            tr.appendChild(td);
+          });
           return tr;
         }
 
@@ -875,7 +904,7 @@
         });
 
         document.querySelectorAll('th[data-sort]').forEach(function (th) {
-          th.addEventListener('click', function () {
+          th.querySelector('button').addEventListener('click', function () {
             var key = th.getAttribute('data-sort');
             if (key === sortKey) sortDir = -sortDir;
             else {
