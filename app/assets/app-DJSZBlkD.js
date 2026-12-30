@@ -1,0 +1,1 @@
+import{U as e,t}from"./index-BtN6Z6tO.js";var n;(function(e){e.Nsis=`nsis`,e.Msi=`msi`,e.Deb=`deb`,e.Rpm=`rpm`,e.AppImage=`appimage`,e.Pacman=`pacman`,e.App=`app`})(n||={});async function r(){return e(`plugin:app|default_window_icon`).then(e=>e?new t(e):null)}export{r as defaultWindowIcon};
